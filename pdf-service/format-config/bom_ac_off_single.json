@@ -52,252 +52,252 @@
             ],
             [
               "1",
-              "Solar Module",
+              "Solar Module (pcs)",
               "{{solar_module_make}}",
               "{{solar_module_capacity}}",
               "{{solar_module_qty}}"
             ],
             [
               "2",
-              "Solar Battery",
+              "Solar Battery (pcs)",
               "{{solar_battery_make}}",
               "{{solar_battery_capacity}}",
               "{{solar_battery_qty}}"
             ],
             [
               "3",
-              "Module Mounting structure (MMS)",
+              "Module Mounting structure (MMS) (set)",
               "{{mms_make}}",
               "{{mms_capacity}}",
               "{{mms_qty}}"
             ],
             [
               "4",
-              "Solar Inverter/PCU",
+              "Solar Inverter/PCU (pcs)",
               "{{inverter_make}}",
               "{{inverter_capacity}}",
               "{{inverter_qty}}"
             ],
             [
               "5",
-              "Changeover switch / Bypass switch - 1",
+              "Changeover switch / Bypass switch - 1 (pcs)",
               "{{ changeover1_make }}",
               "{{ changeover1_capacity }}",
               "{{ changeover1_qty }}"
             ],
             [
               "6",
-              "Changeover switch / Bypass switch - 2",
+              "Changeover switch / Bypass switch - 2 (pcs)",
               "{{ changeover2_make }}",
               "{{ changeover2_capacity }}",
               "{{ changeover2_qty }}"
             ],
             [
               "7",
-              "Copper cable (Module – Module-AJB) -PV1-F (Solar cables)",
+              "Copper cable (Module – Module-AJB) -PV1-F (Solar cables) (m)",
               "{{ module_ajb_pv1f_make }}",
               "{{ module_ajb_pv1f_capacity }}",
               "{{ module_ajb_pv1f_qty }}"
             ],
             [
               "8",
-              "Copper Cable (Red + Black) (AJB - Inverter)- (DC Cables) ",
+              "Copper Cable (Red + Black) (AJB - Inverter)- (DC Cables) (m)",
               "{{ ajb_inverter_dc_make }}",
               "{{ ajb_inverter_dc_capacity }}",
               "{{ ajb_inverter_dc_qty }}"
             ],
             [
               "9",
-              "Cables (or) Strips (Battery -Battery) - (DC Copper Cables)",
+              "Cables (or) Strips (Battery -Battery) - (DC Copper Cables) (pcs)",
               "{{ battery_battery_dc_make }}",
               "{{ battery_battery_dc_capacity }}",
               "{{ battery_battery_dc_qty }}"
             ],
             [
               "10",
-              "Copper Cable (Red + Black) (Battery - Inverter)- (DC Cables)",
+              "Copper Cable (Red + Black) (Battery - Inverter)- (DC Cables) (m)",
               "{{ battery_inverter_dc_make }}",
               "{{ battery_inverter_dc_capacity }}",
               "{{ battery_inverter_dc_qty }}"
             ],
             [
               "11",
-              "DC Earthing (Panels + MMS + Battery rack + Inverter rack)",
+              "DC Earthing (Panels + MMS + Battery rack + Inverter rack) (m)",
               "{{ dc_earthing_make }}",
               "{{ dc_earthing_capacity }}",
               "{{ dc_earthing_qty }}"
             ],
             [
               "12",
-              "Earthing Cable for COS and Switch Disconnector",
+              "Earthing Cable for COS and Switch Disconnector (m)",
               "{{ earthing_cable_cos_sd_make }}",
               "{{ earthing_cable_cos_sd_capacity }}",
               "{{ earthing_cable_cos_sd_qty }}"
             ],
             [
               "13",
-              "Voltage Sensing Cable for Remote Monitoring System (Red)",
+              "Voltage Sensing Cable for Remote Monitoring System (Red) (m)",
               "{{ voltage_sensing_red_make }}",
               "{{ voltage_sensing_red_capacity }}",
               "{{ voltage_sensing_red_qty }}"
             ],
             [
               "14",
-              "Earthing Cable (AJB, GIPB, Inverter & Battery rack)",
+              "Earthing Cable (AJB, GIPB, Inverter & Battery rack) (m)",
               "{{ earthing_cable_agib_make }}",
               "{{ earthing_cable_agib_capacity }}",
               "{{ earthing_cable_agib_qty }}"
             ],
             [
               "15",
-              "Cable / down conductor for Lightning Arrestor",
+              "Cable / down conductor for Lightning Arrestor (m)",
               "{{ lightning_down_conductor_make }}",
               "{{ lightning_down_conductor_capacity }}",
               "{{ lightning_down_conductor_qty }}"
             ],
             [
               "16",
-              "Earthing Kit",
+              "Earthing Kit (set)",
               "{{ earthing_kit_make }}",
               "{{ earthing_kit_capacity }}",
               "{{ earthing_kit_qty }}"
             ],
             [
               "17",
-              "Lightning Protection System",
+              "Lightning Protection System (set)",
               "{{ lightning_protection_make }}",
               "{{ lightning_protection_capacity }}",
               "{{ lightning_protection_qty }}"
             ],
             [
               "18",
-              "Grid Input Protection Box with SPD and MCB",
+              "Grid Input Protection Box with SPD and MCB (pcs)",
               "{{ grid_input_protection_make }}",
               "{{ grid_input_protection_capacity }}",
               "{{ grid_input_protection_qty }}"
             ],
             [
               "19a",
-              "Battery trolley box with wheels – Hard Plastic ",
+              "Battery trolley box with wheels – Hard Plastic (pcs)",
               "{{ battery_trolley_box_make }}",
               "{{ battery_trolley_box_capacity }}",
               "{{ battery_trolley_box_qty }}"
             ],
             [
               "19b",
-              "Battery rack with the following: 1. Acid absorbent mat",
+              "Battery rack with the following: 1. Acid absorbent mat (sq m)",
               "{{ battery_rack_acid_absorbent_mat_make }}",
               "{{ battery_rack_acid_absorbent_mat_capacity }}",
               "{{ battery_rack_acid_absorbent_mat_qty }}"
             ],
             [
               "19b",
-              "Battery rack with the following: 2. Electrical Insulation mat (Minimum (0.4 kV)",
+              "Battery rack with the following: 2. Electrical Insulation mat (Minimum (0.4 kV) (sq m)",
               "{{ battery_rack_electrical_insulation_mat_make }}",
               "{{ battery_rack_electrical_insulation_mat_capacity }}",
               "{{ battery_rack_electrical_insulation_mat_qty }}"
             ],
             [
               "20a",
-              "Inverter Elevation Leg ",
+              "Inverter Elevation Leg (set)",
               "{{ inverter_elevation_leg_make }}",
               "{{ inverter_elevation_leg_capacity }}",
               "{{ inverter_elevation_leg_qty }}"
             ],
             [
               "20b",
-              "Inverter Rack with the Following: 1. Electrical Insulation mat (Minimum 0.4 kV) ",
+              "Inverter Rack with the Following: 1. Electrical Insulation mat (Minimum 0.4 kV) (sq m)",
               "{{ inverter_rack_electrical_insulation_mat_make }}",
               "{{ inverter_rack_electrical_insulation_mat_capacity }}",
               "{{ inverter_rack_electrical_insulation_mat_qty }}"
             ],
             [
               "21",
-              "DC Combiner Box ",
+              "DC Combiner Box (pcs)",
               "{{ dc_combiner_box_make }}",
               "{{ dc_combiner_box_capacity }}",
               "{{ dc_combiner_box_qty }}"
             ],
             [
               "22",
-              "Solar Array Junction Box with MCB and SPD and String Fuse ",
+              "Solar Array Junction Box with MCB and SPD and String Fuse (pcs)",
               "{{ solar_array_junction_box_make }}",
               "{{ solar_array_junction_box_capacity }}",
               "{{ solar_array_junction_box_qty }}"
             ],
             [
               "23",
-              "Load side MCB with Conduit box ",
+              "Load side MCB with Conduit box (pcs)",
               "{{ load_side_mcb_conduit_box_make }}",
               "{{ load_side_mcb_conduit_box_capacity }}",
               "{{ load_side_mcb_conduit_box_qty }}"
             ],
             [
               "24",
-              "Marking for AC earthing with Elevated Plaques (GIPB + Inverter + Loads + Changeover Switch 1 & 2 + Inverter rack) ",
+              "Marking for AC earthing with Elevated Plaques (GIPB + Inverter + Loads + Changeover Switch 1 & 2 + Inverter rack) (pcs)",
               "{{ marking_ac_earthing_make }}",
               "{{ marking_ac_earthing_capacity }}",
               "{{ marking_ac_earthing_qty }}"
             ],
             [
               "25",
-              "Marking for DC earthing with Elevated Plaques (AJB + MMS + Panels + Switch Disconnector + Battery Rack) ",
+              "Marking for DC earthing with Elevated Plaques (AJB + MMS + Panels + Switch Disconnector + Battery Rack) (pcs)",
               "{{ marking_dc_earthing_make }}",
               "{{ marking_dc_earthing_capacity }}",
               "{{ marking_dc_earthing_qty }}"
             ],
             [
               "26",
-              "Marking of Lightning Arrester Earthing with Elevated Plaques ",
+              "Marking of Lightning Arrester Earthing with Elevated Plaques (pcs)",
               "{{ marking_lightning_arrester_make }}",
               "{{ marking_lightning_arrester_capacity }}",
               "{{ marking_lightning_arrester_qty }}"
             ],
             [
               "27",
-              "Single Line Diagram (SLD) for the system ",
+              "Single Line Diagram (SLD) for the system (pcs)",
               "{{ sld_make }}",
               "{{ sld_capacity }}",
               "{{ sld_qty }}"
             ],
             [
               "28",
-              "Do's and Don'ts Practices Poster (Solar Panels, Battery and Inverter) ",
+              "Do's and Don'ts Practices Poster (Solar Panels, Battery and Inverter) (pcs)",
               "{{ dos_donts_poster_make }}",
               "{{ dos_donts_poster_capacity }}",
               "{{ dos_donts_poster_qty }}"
             ],
             [
               "29",
-              "Signboard for Danger (Electric Shock & High Voltage, No Fire and PASS) ",
+              "Signboard for Danger (Electric Shock & High Voltage, No Fire and PASS) (pcs)",
               "{{ signboard_danger_make }}",
               "{{ signboard_danger_capacity }}",
               "{{ signboard_danger_qty }}"
             ],
             [
               "30",
-              "I/P and O/P wiring of Grid Connection-ac cable ",
+              "I/P and O/P wiring of Grid Connection-ac cable (m)",
               "{{ grid_connection_wiring_make }}",
               "{{ grid_connection_wiring_capacity }}",
               "{{ grid_connection_wiring_qty }}"
             ],
             [
               "31",
-              "Fire Extinguisher ",
+              "Fire Extinguisher (pcs)",
               "{{ fire_extinguisher_make }}",
               "{{ fire_extinguisher_capacity }}",
               "{{ fire_extinguisher_qty }}"
             ],
             [
               "32",
-              "Metallic Enclosure with Isolator’s having minimum gap of 1 inch.(PV, Battery & Grid Input to Inverter) ",
+              "Metallic Enclosure with Isolator’s having minimum gap of 1 inch.(PV, Battery & Grid Input to Inverter) (pcs)",
               "{{ metallic_enclosure_make }}",
               "{{ metallic_enclosure_capacity }}",
               "{{ metallic_enclosure_qty }}"
             ],
             [
               "33",
-              "Consumables ",
+              "Consumables (lot)",
               "{{ consumables_make }}",
               "{{ consumables_capacity }}",
               "{{ consumables_qty }}"
@@ -323,7 +323,7 @@
             ],
             [
               "1",
-              "LED Bulb",
+              "LED Bulb (pcs)",
               "{{led_bulb_1_make}}",
               "{{led_bulb_1_capacity}}",
               "{{led_bulb_1_qty}}",
@@ -331,7 +331,7 @@
             ],
             [
               "2",
-              "LED Bulb",
+              "LED Bulb (pcs)",
               "{{led_bulb_2_make}}",
               "{{led_bulb_2_capacity}}",
               "{{led_bulb_2_qty}}",
@@ -339,7 +339,7 @@
             ],
             [
               "3",
-              "LED Tube light",
+              "LED Tube light (pcs)",
               "{{led_tube_light_1_make}}",
               "{{led_tube_light_1_capacity}}",
               "{{led_tube_light_1_qty}}",
@@ -347,7 +347,7 @@
             ],
             [
               "4",
-              "LED Tube light",
+              "LED Tube light (pcs)",
               "{{led_tube_light_2_make}}",
               "{{led_tube_light_2_capacity}}",
               "{{led_tube_light_2_qty}}",
@@ -355,7 +355,7 @@
             ],
             [
               "5",
-              "Ceiling fan with regulators – Two modular",
+              "Ceiling fan with regulators – Two modular (pcs)",
               "{{ ceiling_fan_regulators_make }}",
               "{{ ceiling_fan_regulators_capacity }}",
               "{{ ceiling_fan_regulators_qty }}",
@@ -363,7 +363,7 @@
             ],
             [
               "6",
-              "Wall Mounted Fan",
+              "Wall Mounted Fan (pcs)",
               "{{ wall_mounted_fan_make }}",
               "{{ wall_mounted_fan_capacity }}",
               "{{ wall_mounted_fan_qty }}",
@@ -371,7 +371,7 @@
             ],
             [
               "7",
-              "Outdoor light with automatic control switch (for dusk to dawn operations)",
+              "Outdoor light with automatic control switch (for dusk to dawn operations) (pcs)",
               "{{ outdoor_light_auto_control_make }}",
               "{{ outdoor_light_auto_control_capacity }}",
               "{{ outdoor_light_auto_control_qty }}",
@@ -379,7 +379,7 @@
             ],
             [
               "8",
-              "Outdoor light arm - Rust free (GI Material)",
+              "Outdoor light arm - Rust free (GI Material) (pcs)",
               "{{ outdoor_light_arm_make }}",
               "{{ outdoor_light_arm_capacity }}",
               "{{ outdoor_light_arm_qty }}",
@@ -472,385 +472,385 @@
             ],
             [
               "1",
-              "AC Distribution Box",
+              "AC Distribution Box (pcs)",
               "{{ac_distribution_box_make}}",
               "{{ac_distribution_box_capacity}}",
               "{{ac_distribution_box_qty}}"
             ],
             [
               "2",
-              "RCCB - 1",
+              "RCCB - 1 (pcs)",
               "{{rccb_1_make}}",
               "{{rccb_1_capacity}}",
               "{{rccb_1_qty}}"
             ],
             [
               "3",
-              "RCCB - 2",
+              "RCCB - 2 (pcs)",
               "{{rccb_2_make}}",
               "{{rccb_2_capacity}}",
               "{{rccb_2_qty}}"
             ],
             [
               "4",
-              "RCCB - 3",
+              "RCCB - 3 (pcs)",
               "{{rccb_3_make}}",
               "{{rccb_3_capacity}}",
               "{{rccb_3_qty}}"
             ],
             [
               "5",
-              "Isolator - 1",
+              "Isolator - 1 (pcs)",
               "{{ isolator_1_make }}",
               "{{ isolator_1_capacity }}",
               "{{ isolator_1_qty }}"
             ],
             [
               "6",
-              "Isolator - 2",
+              "Isolator - 2 (pcs)",
               "{{isolator_2_make}}",
               "{{ isolator_2_capacity }}",
               "{{ isolator_2_qty }}"
             ],
             [
               "7",
-              "Isolator - 3",
+              "Isolator - 3 (pcs)",
               "{{isolator_3_make}}",
               "{{ isolator_3_capacity }}",
               "{{ isolator_3_qty }}"
             ],
             [
               "8",
-              "Main MCB",
+              "Main MCB (pcs)",
               "{{main_mcb_make}}",
               "{{ main_mcb_capacity }}",
               "{{ main_mcb_qty }}"
             ],
             [
               "9",
-              "MCB Circuit - 1",
+              "MCB Circuit - 1 (pcs)",
               "{{mcb_circuit_1_make}}",
               "{{ mcb_circuit_1_capacity }}",
               "{{ mcb_circuit_1_qty }}"
             ],
             [
               "10",
-              "MCB Circuit - 2",
+              "MCB Circuit - 2 (pcs)",
               "{{mcb_circuit_2_make}}",
               "{{ mcb_circuit_2_capacity }}",
               "{{ mcb_circuit_2_qty }}"
             ],
             [
               "11",
-              "MCB Circuit - 3",
+              "MCB Circuit - 3 (pcs)",
               "{{mcb_circuit_3_make}}",
               "{{ mcb_circuit_3_capacity }}",
               "{{ mcb_circuit_3_qty }}"
             ],
             [
               "12",
-              "MCB Circuit - 4",
+              "MCB Circuit - 4 (pcs)",
               "{{mcb_circuit_4_make}}",
               "{{ mcb_circuit_4_capacity }}",
               "{{ mcb_circuit_4_qty }}"
             ],
             [
               "13",
-              "MCB Circuit - 5",
+              "MCB Circuit - 5 (pcs)",
               "{{mcb_circuit_5_make}}",
               "{{ mcb_circuit_5_capacity }}",
               "{{ mcb_circuit_5_qty }}"
             ],
             [
               "14",
-              "Fan Regulator",
+              "Fan Regulator (pcs)",
               "{{fan_regulator_make}}",
               "{{ fan_regulator_capacity }}",
               "{{ fan_regulator_qty }}"
             ],
             [
               "15",
-              "Socket (Modular)",
+              "Socket (Modular) (pcs)",
               "{{socket_modular_make}}",
               "{{ socket_modular_capacity }}",
               "{{ socket_modular_qty }}"
             ],
             [
               "16",
-              "Switch (Modular)",
+              "Switch (Modular) (pcs)",
               "{{switch_modular_make}}",
               "{{ switch_modular_capacity }}",
               "{{ switch_modular_qty }}"
             ],
             [
               "17",
-              "16 A Combo Socket with indicators",
+              "16 A Combo Socket with indicators (pcs)",
               "{{16_a_combo_socket_with_indicators_make}}",
               "{{ 16_a_combo_socket_with_indicators_capacity }}",
               "{{ 16_a_combo_socket_with_indicators_qty }}"
             ],
             [
               "18",
-              "Power Cable - 1 (Red)",
+              "Power Cable - 1 (Red) (m)",
               "{{power_cable_1_red_make}}",
               "{{ power_cable_1_red_capacity }}",
               "{{ power_cable_1_red_qty }}"
             ],
             [
               "19",
-              "Power Cable - 1 (Black)",
+              "Power Cable - 1 (Black) (m)",
               "{{power_cable_1_black_make}}",
               "{{ power_cable_1_black_capacity }}",
               "{{ power_cable_1_black_qty }}"
             ],
             [
               "20",
-              "Power Cable - 2 (Red)",
+              "Power Cable - 2 (Red) (m)",
               "{{power_cable_2_red_make}}",
               "{{ power_cable_2_red_capacity }}",
               "{{ power_cable_2_red_qty }}"
             ],
             [
               "21",
-              "Power Cable - 2 (Black)",
+              "Power Cable - 2 (Black) (m)",
               "{{power_cable_2_black_make}}",
               "{{ power_cable_2_black_capacity }}",
               "{{ power_cable_2_black_qty }}"
             ],
             [
               "22",
-              "Power Cable - 3 (Red)",
+              "Power Cable - 3 (Red) (m)",
               "{{power_cable_3_red_make}}",
               "{{ power_cable_3_red_capacity }}",
               "{{ power_cable_3_red_qty }}"
             ],
             [
               "23",
-              "Power Cable - 3 (Black)",
+              "Power Cable - 3 (Black) (m)",
               "{{power_cable_3_black_make}}",
               "{{ power_cable_3_black_capacity }}",
               "{{ power_cable_3_black_qty }}"
             ],
             [
               "24",
-              "Earthing Cable – 1 (Green)",
+              "Earthing Cable – 1 (Green) (m)",
               "{{earthing_cable_1_green_make}}",
               "{{ earthing_cable_1_green_capacity }}",
               "{{ earthing_cable_1_green_qty }}"
             ],
             [
               "25",
-              "Earthing Cable – 2 (Green)",
+              "Earthing Cable – 2 (Green) (m)",
               "{{earthing_cable_2_green_make}}",
               "{{ earthing_cable_2_green_capacity }}",
               "{{ earthing_cable_2_green_qty }}"
             ],
             [
               "26",
-              "Ceiling Rose",
+              "Ceiling Rose (pcs)",
               "{{ceiling_rose_make}}",
               "{{ ceiling_rose_capacity }}",
               "{{ ceiling_rose_qty }}"
             ],
             [
               "27",
-              "Angle Holder",
+              "Angle Holder (pcs)",
               "{{angle_holder_make}}",
               "{{ angle_holder_capacity }}",
               "{{ angle_holder_qty }}"
             ],
             [
               "28",
-              "1 modular Switch Box with plate",
+              "1 modular Switch Box with plate (pcs)",
               "{{1_modular_switch_box_with_plate_make}}",
               "{{ 1_modular_switch_box_with_plate_capacity }}",
               "{{ 1_modular_switch_box_with_plate_qty }}"
             ],
             [
               "29",
-              "2 modular Switch Box with plate",
+              "2 modular Switch Box with plate (pcs)",
               "{{2_modular_switch_box_with_plate_make}}",
               "{{ 2_modular_switch_box_with_plate_capacity }}",
               "{{ 2_modular_switch_box_with_plate_qty }}"
             ],
             [
               "30",
-              "3 modular Switch Box with plate",
+              "3 modular Switch Box with plate (pcs)",
               "{{3_modular_switch_box_with_plate_make}}",
               "{{ 3_modular_switch_box_with_plate_capacity }}",
               "{{ 3_modular_switch_box_with_plate_qty }}"
             ],
             [
               "31",
-              "4 modular Switch Box with plate",
+              "4 modular Switch Box with plate (pcs)",
               "{{4_modular_switch_box_with_plate_make}}",
               "{{ 4_modular_switch_box_with_plate_capacity }}",
               "{{ 4_modular_switch_box_with_plate_qty }}"
             ],
             [
               "32",
-              "6 modular Switch Box with plate",
+              "6 modular Switch Box with plate (pcs)",
               "{{6_modular_switch_box_with_plate_make}}",
               "{{ 6_modular_switch_box_with_plate_capacity }}",
               "{{ 6_modular_switch_box_with_plate_qty }}"
             ],
             [
               "33",
-              "8 modular Switch Box with plate",
+              "8 modular Switch Box with plate (pcs)",
               "{{8_modular_switch_box_with_plate_make}}",
               "{{ 8_modular_switch_box_with_plate_capacity }}",
               "{{ 8_modular_switch_box_with_plate_qty }}"
             ],
             [
               "34",
-              "Modular Box Blank plate (Dummy)",
+              "Modular Box Blank plate (Dummy) (pcs)",
               "{{modular_box_blank_plate_dummy_make}}",
               "{{ modular_box_blank_plate_dummy_capacity }}",
               "{{ modular_box_blank_plate_dummy_qty }}"
             ],
             [
               "35",
-              "UPVC Conduit Pipe (White)",
+              "UPVC Conduit Pipe (White) (m)",
               "{{upvc_conduit_pipe_white_make}}",
               "{{ upvc_conduit_pipe_white_capacity }}",
               "{{ upvc_conduit_pipe_white_qty }}"
             ],
             [
               "36",
-              "UPVC - Coupler (White)",
+              "UPVC - Coupler (White) (pcs)",
               "{{upvc_coupler_white_make}}",
               "{{ upvc_coupler_white_capacity }}",
               "{{ upvc_coupler_white_qty }}"
             ],
             [
               "37",
-              "UPVC Conduit Tee Joint",
+              "UPVC Conduit Tee Joint (pcs)",
               "{{upvc_conduit_tee_joint_make}}",
               "{{ upvc_conduit_tee_joint_capacity }}",
               "{{ upvc_conduit_tee_joint_qty }}"
             ],
             [
               "38",
-              "UPVC - Short & Long Elbow (White)",
+              "UPVC - Short & Long Elbow (White) (pcs)",
               "{{upvc_short_long_elbow_white_make}}",
               "{{ upvc_short_long_elbow_white_capacity }}",
               "{{ upvc_short_long_elbow_white_qty }}"
             ],
             [
               "39",
-              "2-way Junction Box",
+              "2-way Junction Box (pcs)",
               "{{2_way_junction_box_make}}",
               "{{ 2_way_junction_box_capacity }}",
               "{{ 2_way_junction_box_qty }}"
             ],
             [
               "40",
-              "3-way Junction Box",
+              "3-way Junction Box (pcs)",
               "{{3_way_junction_box_make}}",
               "{{ 3_way_junction_box_capacity }}",
               "{{ 3_way_junction_box_qty }}"
             ],
             [
               "41",
-              "4-way Junction Box",
+              "4-way Junction Box (pcs)",
               "{{4_way_junction_box_make}}",
               "{{ 4_way_junction_box_capacity }}",
               "{{ 4_way_junction_box_qty }}"
             ],
             [
               "42",
-              "Square Box",
+              "Square Box (pcs)",
               "{{square_box_make}}",
               "{{ square_box_capacity }}",
               "{{ square_box_qty }}"
             ],
             [
               "43",
-              "Plastic wall lug",
+              "Plastic wall lug (pcs)",
               "{{plastic_wall_lug_make}}",
               "{{ plastic_wall_lug_capacity }}",
               "{{ plastic_wall_lug_qty }}"
             ],
             [
               "44",
-              "Plastic wall lug",
+              "Plastic wall lug (pcs)",
               "{{plastic_wall_lug_make}}",
               "{{ plastic_wall_lug_capacity }}",
               "{{ plastic_wall_lug_qty }}"
             ],
             [
               "45",
-              "Screw",
+              "Screw (pcs)",
               "{{screw_make}}",
               "{{ screw_capacity }}",
               "{{ screw_qty }}"
             ],
             [
               "46",
-              "Screw",
+              "Screw (pcs)",
               "{{screw_make}}",
               "{{ screw_capacity }}",
               "{{ screw_qty }}"
             ],
             [
               "47",
-              "Electrical Insulating Tape",
+              "Electrical Insulating Tape (roll)",
               "{{electrical_insulating_tape_make}}",
               "{{ electrical_insulating_tape_capacity }}",
               "{{ electrical_insulating_tape_qty }}"
             ],
             [
               "48",
-              "Pipe Saddle Clamps",
+              "Pipe Saddle Clamps (pcs)",
               "{{pipe_saddle_clamps_make}}",
               "{{ pipe_saddle_clamps_capacity }}",
               "{{ pipe_saddle_clamps_qty }}"
             ],
             [
               "49",
-              "Saddle Nail",
+              "Saddle Nail (pcs)",
               "{{saddle_nail_make}}",
               "{{ saddle_nail_capacity }}",
               "{{ saddle_nail_qty }}"
             ],
             [
               "50",
-              "Cable Tie",
+              "Cable Tie (pcs)",
               "{{cable_tie_make}}",
               "{{ cable_tie_capacity }}",
               "{{ cable_tie_qty }}"
             ],
             [
               "51",
-              "Cable Lugs - 1",
+              "Cable Lugs - 1 (pcs)",
               "{{cable_lugs_1_make}}",
               "{{ cable_lugs_1_capacity }}",
               "{{ cable_lugs_1_qty }}"
             ],
             [
               "52",
-              "Cable Lugs - 2",
+              "Cable Lugs - 2 (pcs)",
               "{{cable_lugs_2_make}}",
               "{{ cable_lugs_2_capacity }}",
               "{{ cable_lugs_2_qty }}"
             ],
             [
               "53",
-              "Flexible Pipe",
+              "Flexible Pipe (m)",
               "{{flexible_pipe_make}}",
               "{{ flexible_pipe_capacity }}",
               "{{ flexible_pipe_qty }}"
             ],
             [
               "54",
-              "Labelling Tags (Load identification tags)",
+              "Labelling Tags (Load identification tags) (pcs)",
               "{{labelling_tags_load_identification_tags_make}}",
               "{{ labelling_tags_load_identification_tags_capacity }}",
               "{{ labelling_tags_load_identification_tags_qty }}"
             ],
             [
               "55",
-              "Labelling Tags (Cable identification tags)",
+              "Labelling Tags (Cable identification tags) (pcs)",
               "{{labelling_tags_cable_identification_tags_make}}",
               "{{ labelling_tags_cable_identification_tags_capacity }}",
               "{{ labelling_tags_cable_identification_tags_qty }}"

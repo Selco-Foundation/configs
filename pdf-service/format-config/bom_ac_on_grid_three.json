@@ -67,175 +67,175 @@
             ],
             [
               "1",
-              "Solar Module",
+              "Solar Module (pcs)",
               "{{ solar_module_make }}",
               "{{ solar_module_capacity }}",
               "{{ solar_module_qty }}"
             ],
             [
               "2",
-              "Solar Battery",
+              "Solar Battery (pcs)",
               "{{ solar_battery_make }}",
               "{{ solar_battery_capacity }}",
               "{{ solar_battery_qty }}"
             ],
             [
               "3",
-              "Module Mounting structure (MMS)",
+              "Module Mounting structure (MMS) (set)",
               "{{ mms_make }}",
               "{{ mms_capacity }}",
               "{{ mms_qty }}"
             ],
             [
               "4",
-              "Solar On-Grid PCU/Inverter",
+              "Solar On-Grid PCU/Inverter (pcs)",
               "{{ solar_on_grid_pcu_inverter_make }}",
               "{{ solar_on_grid_pcu_inverter_capacity }}",
               "{{ solar_on_grid_pcu_inverter_qty }}"
             ],
             [
               "5",
-              "Copper Cable (Red + Black) (Module – Module-AJB) -PV1-F (Solar cables)",
+              "Copper Cable (Red + Black) (Module – Module-AJB) -PV1-F (Solar cables) (m)",
               "{{ module_ajb_pv1f_make }}",
               "{{ module_ajb_pv1f_capacity }}",
               "{{ module_ajb_pv1f_qty }}"
             ],
             [
               "6",
-              "Copper Cable (Red + Black) (AJB - Inverter)- (DC Cables)",
+              "Copper Cable (Red + Black) (AJB - Inverter)- (DC Cables) (m)",
               "{{ ajb_inverter_dc_make }}",
               "{{ ajb_inverter_dc_capacity }}",
               "{{ ajb_inverter_dc_qty }}"
             ],
             [
               "7",
-              "Copper Cable – 1 (PCU/Inverter to ACDB)",
+              "Copper Cable – 1 (PCU/Inverter to ACDB) (m)",
               "{{ pcu_inverter_acdb_copper_cable_1_make }}",
               "{{ pcu_inverter_acdb_copper_cable_1_capacity }}",
               "{{ pcu_inverter_acdb_copper_cable_1_qty }}"
             ],
             [
               "8",
-              "Copper Cable – 2 (ACDB + Solar meter + LT panel + Net meter + Grid)",
+              "Copper Cable – 2 (ACDB + Solar meter + LT panel + Net meter + Grid) (m)",
               "{{ acdb_solar_meter_lt_panel_net_meter_grid_copper_cable_2_make }}",
               "{{ acdb_solar_meter_lt_panel_net_meter_grid_copper_cable_2_capacity }}",
               "{{ acdb_solar_meter_lt_panel_net_meter_grid_copper_cable_2_qty }}"
             ],
             [
               "9",
-              "DC Earthing Cable – 1 (Panels + MMS + AJB)",
+              "DC Earthing Cable – 1 (Panels + MMS + AJB) (m)",
               "{{ dc_earthing_cable_1_make }}",
               "{{ dc_earthing_cable_1_capacity }}",
               "{{ dc_earthing_cable_1_qty }}"
             ],
             [
               "10",
-              "DC Earthing Cable – 2 (AJB + ACDB + Inverter)",
+              "DC Earthing Cable – 2 (AJB + ACDB + Inverter) (m)",
               "{{ dc_earthing_cable_2_make }}",
               "{{ dc_earthing_cable_2_capacity }}",
               "{{ dc_earthing_cable_2_qty }}"
             ],
             [
               "11",
-              "Earthing Cable / Down conductor for Lightning Arrestor",
+              "Earthing Cable / Down conductor for Lightning Arrestor (m)",
               "{{ earthing_down_conductor_lightning_arrestor_make }}",
               "{{ earthing_down_conductor_lightning_arrestor_capacity }}",
               "{{ earthing_down_conductor_lightning_arrestor_qty }}"
             ],
             [
               "12",
-              "Earthing Kit",
+              "Earthing Kit (set)",
               "{{ earthing_kit_make }}",
               "{{ earthing_kit_capacity }}",
               "{{ earthing_kit_qty }}"
             ],
             [
               "13",
-              "Lightning Protection System",
+              "Lightning Protection System (set)",
               "{{ lightning_protection_make }}",
               "{{ lightning_protection_capacity }}",
               "{{ lightning_protection_qty }}"
             ],
             [
               "14",
-              "ACDB with Relay Contractor + SPD + MCB + Solar Meter",
+              "ACDB with Relay Contractor + SPD + MCB + Solar Meter (pcs)",
               "{{ acdb_relay_spd_mcb_solar_meter_make }}",
               "{{ acdb_relay_spd_mcb_solar_meter_capacity }}",
               "{{ acdb_relay_spd_mcb_solar_meter_qty }}"
             ],
             [
               "15",
-              "Solar Array Junction Box with MCB and SPD and String Fuse.",
+              "Solar Array Junction Box with MCB and SPD and String Fuse. (pcs)",
               "{{ solar_array_junction_box_make }}",
               "{{ solar_array_junction_box_capacity }}",
               "{{ solar_array_junction_box_qty }}"
             ],
             [
               "16",
-              "LT Panel with Net-Meter",
+              "LT Panel with Net-Meter (pcs)",
               "{{ lt_panel_net_meter_make }}",
               "{{ lt_panel_net_meter_capacity }}",
               "{{ lt_panel_net_meter_qty }}"
             ],
             [
               "17",
-              "Marking for AC earthing with Elevated Plaques (ACDB + Inverter)",
+              "Marking for AC earthing with Elevated Plaques (ACDB + Inverter) (pcs)",
               "{{ marking_ac_earthing_make }}",
               "{{ marking_ac_earthing_capacity }}",
               "{{ marking_ac_earthing_qty }}"
             ],
             [
               "18",
-              "Marking for DC earthing with Elevated Plaques (AJB + MMS + Panels)",
+              "Marking for DC earthing with Elevated Plaques (AJB + MMS + Panels) (pcs)",
               "{{ marking_dc_earthing_make }}",
               "{{ marking_dc_earthing_capacity }}",
               "{{ marking_dc_earthing_qty }}"
             ],
             [
               "19",
-              "Marking of Lightning Arrester Earthing with Elevated Plaques",
+              "Marking of Lightning Arrester Earthing with Elevated Plaques (pcs)",
               "{{ marking_lightning_arrester_make }}",
               "{{ marking_lightning_arrester_capacity }}",
               "{{ marking_lightning_arrester_qty }}"
             ],
             [
               "20",
-              "Single Line Diagram (SLD) for the system",
+              "Single Line Diagram (SLD) for the system (pcs)",
               "{{ sld_make }}",
               "{{ sld_capacity }}",
               "{{ sld_qty }}"
             ],
             [
               "21",
-              "Do's and Don'ts Practices Poster (Solar Panels, Battery and Inverter)",
+              "Do's and Don'ts Practices Poster (Solar Panels, Battery and Inverter) (pcs)",
               "{{ dos_donts_poster_make }}",
               "{{ dos_donts_poster_capacity }}",
               "{{ dos_donts_poster_qty }}"
             ],
             [
               "22",
-              "Signboard for Danger (Electric Shock & High Voltage), No Fire and PASS",
+              "Signboard for Danger (Electric Shock & High Voltage), No Fire and PASS (pcs)",
               "{{ signboard_danger_make }}",
               "{{ signboard_danger_capacity }}",
               "{{ signboard_danger_qty }}"
             ],
             [
               "23",
-              "Fire Extinguisher",
+              "Fire Extinguisher (pcs)",
               "{{ fire_extinguisher_make }}",
               "{{ fire_extinguisher_capacity }}",
               "{{ fire_extinguisher_qty }}"
             ],
             [
               "24",
-              "Isolator MCBs with PVC case",
+              "Isolator MCBs with PVC case (pcs)",
               "{{ isolator_mcbs_pvc_case_make }}",
               "{{ isolator_mcbs_pvc_case_capacity }}",
               "{{ isolator_mcbs_pvc_case_qty }}"
             ],
             [
               "25",
-              "Consumables",
+              "Consumables (lot)",
               "{{ consumables_make }}",
               "{{ consumables_capacity }}",
               "{{ consumables_qty }}"
