@@ -185,14 +185,14 @@
             ],
             [
               "19b",
-              "Battery rack with the following: 1. Acid absorbent mat (sq m)",
+              "Battery rack with the following: 1. Acid absorbent mat (pcs)",
               "{{ battery_rack_acid_absorbent_mat_make }}",
               "{{ battery_rack_acid_absorbent_mat_capacity }}",
               "{{ battery_rack_acid_absorbent_mat_qty }}"
             ],
             [
               "19b",
-              "Battery rack with the following: 2. Electrical Insulation mat (Minimum (0.4 kV) (sq m)",
+              "Battery rack with the following: 2. Electrical Insulation mat (Minimum (0.4 kV) (pcs)",
               "{{ battery_rack_electrical_insulation_mat_make }}",
               "{{ battery_rack_electrical_insulation_mat_capacity }}",
               "{{ battery_rack_electrical_insulation_mat_qty }}"
@@ -206,7 +206,7 @@
             ],
             [
               "20b",
-              "Inverter Rack with the Following: 1. Electrical Insulation mat (Minimum 0.4 kV) (sq m)",
+              "Inverter Rack with the Following: 1. Electrical Insulation mat (Minimum 0.4 kV) (pcs)",
               "{{ inverter_rack_electrical_insulation_mat_make }}",
               "{{ inverter_rack_electrical_insulation_mat_capacity }}",
               "{{ inverter_rack_electrical_insulation_mat_qty }}"
