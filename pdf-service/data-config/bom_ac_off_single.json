@@ -2994,6 +2994,432 @@
                     }
                   ]
                 }
+              },
+              {
+                "variable": "16_a_combo_socket_with_indicators_uom_nos",
+                "value": {
+                  "path": "$.16_a_combo_socket_with_indicators_uom_nos"
+                }
+              },
+              {
+                "variable": "1_modular_switch_box_with_plate_uom_nos",
+                "value": {
+                  "path": "$.1_modular_switch_box_with_plate_uom_nos"
+                }
+              },
+              {
+                "variable": "2_modular_switch_box_with_plate_uom_nos",
+                "value": {
+                  "path": "$.2_modular_switch_box_with_plate_uom_nos"
+                }
+              },
+              {
+                "variable": "2_way_junction_box_uom_nos",
+                "value": {
+                  "path": "$.2_way_junction_box_uom_nos"
+                }
+              },
+              {
+                "variable": "3_modular_switch_box_with_plate_uom_nos",
+                "value": {
+                  "path": "$.3_modular_switch_box_with_plate_uom_nos"
+                }
+              },
+              {
+                "variable": "3_way_junction_box_uom_nos",
+                "value": {
+                  "path": "$.3_way_junction_box_uom_nos"
+                }
+              },
+              {
+                "variable": "4_modular_switch_box_with_plate_uom_nos",
+                "value": {
+                  "path": "$.4_modular_switch_box_with_plate_uom_nos"
+                }
+              },
+              {
+                "variable": "4_way_junction_box_uom_nos",
+                "value": {
+                  "path": "$.4_way_junction_box_uom_nos"
+                }
+              },
+              {
+                "variable": "6_modular_switch_box_with_plate_uom_nos",
+                "value": {
+                  "path": "$.6_modular_switch_box_with_plate_uom_nos"
+                }
+              },
+              {
+                "variable": "8_modular_switch_box_with_plate_uom_nos",
+                "value": {
+                  "path": "$.8_modular_switch_box_with_plate_uom_nos"
+                }
+              },
+              {
+                "variable": "ac_distribution_box_uom_nos",
+                "value": {
+                  "path": "$.ac_distribution_box_uom_nos"
+                }
+              },
+              {
+                "variable": "angle_holder_uom_nos",
+                "value": {
+                  "path": "$.angle_holder_uom_nos"
+                }
+              },
+              {
+                "variable": "battery_rack_acid_absorbent_mat_uom_nos",
+                "value": {
+                  "path": "$.battery_rack_acid_absorbent_mat_uom_nos"
+                }
+              },
+              {
+                "variable": "battery_rack_electrical_insulation_mat_uom_nos",
+                "value": {
+                  "path": "$.battery_rack_electrical_insulation_mat_uom_nos"
+                }
+              },
+              {
+                "variable": "cable_lugs_1_uom_nos",
+                "value": {
+                  "path": "$.cable_lugs_1_uom_nos"
+                }
+              },
+              {
+                "variable": "cable_lugs_2_uom_nos",
+                "value": {
+                  "path": "$.cable_lugs_2_uom_nos"
+                }
+              },
+              {
+                "variable": "cable_tie_uom_packs",
+                "value": {
+                  "path": "$.cable_tie_uom_packs"
+                }
+              },
+              {
+                "variable": "ceiling_fan_regulators_uom_nos",
+                "value": {
+                  "path": "$.ceiling_fan_regulators_uom_nos"
+                }
+              },
+              {
+                "variable": "ceiling_rose_uom_nos",
+                "value": {
+                  "path": "$.ceiling_rose_uom_nos"
+                }
+              },
+              {
+                "variable": "changeover1_uom_nos",
+                "value": {
+                  "path": "$.changeover1_uom_nos"
+                }
+              },
+              {
+                "variable": "changeover2_uom_nos",
+                "value": {
+                  "path": "$.changeover2_uom_nos"
+                }
+              },
+              {
+                "variable": "dc_combiner_box_uom_nos",
+                "value": {
+                  "path": "$.dc_combiner_box_uom_nos"
+                }
+              },
+              {
+                "variable": "dos_donts_poster_uom_nos",
+                "value": {
+                  "path": "$.dos_donts_poster_uom_nos"
+                }
+              },
+              {
+                "variable": "electrical_insulating_tape_uom_nos",
+                "value": {
+                  "path": "$.electrical_insulating_tape_uom_nos"
+                }
+              },
+              {
+                "variable": "fan_regulator_uom_nos",
+                "value": {
+                  "path": "$.fan_regulator_uom_nos"
+                }
+              },
+              {
+                "variable": "fire_extinguisher_uom_nos",
+                "value": {
+                  "path": "$.fire_extinguisher_uom_nos"
+                }
+              },
+              {
+                "variable": "grid_input_protection_uom_nos",
+                "value": {
+                  "path": "$.grid_input_protection_uom_nos"
+                }
+              },
+              {
+                "variable": "inverter_elevation_leg_uom_nos",
+                "value": {
+                  "path": "$.inverter_elevation_leg_uom_nos"
+                }
+              },
+              {
+                "variable": "inverter_rack_electrical_insulation_mat_uom_nos",
+                "value": {
+                  "path": "$.inverter_rack_electrical_insulation_mat_uom_nos"
+                }
+              },
+              {
+                "variable": "inverter_uom_nos",
+                "value": {
+                  "path": "$.inverter_uom_nos"
+                }
+              },
+              {
+                "variable": "isolator_1_uom_nos",
+                "value": {
+                  "path": "$.isolator_1_uom_nos"
+                }
+              },
+              {
+                "variable": "isolator_2_uom_nos",
+                "value": {
+                  "path": "$.isolator_2_uom_nos"
+                }
+              },
+              {
+                "variable": "isolator_3_uom_nos",
+                "value": {
+                  "path": "$.isolator_3_uom_nos"
+                }
+              },
+              {
+                "variable": "labelling_tags_cable_identification_tags_uom_nos",
+                "value": {
+                  "path": "$.labelling_tags_cable_identification_tags_uom_nos"
+                }
+              },
+              {
+                "variable": "labelling_tags_load_identification_tags_uom_nos",
+                "value": {
+                  "path": "$.labelling_tags_load_identification_tags_uom_nos"
+                }
+              },
+              {
+                "variable": "led_bulb_1_uom_nos",
+                "value": {
+                  "path": "$.led_bulb_1_uom_nos"
+                }
+              },
+              {
+                "variable": "led_bulb_2_uom_nos",
+                "value": {
+                  "path": "$.led_bulb_2_uom_nos"
+                }
+              },
+              {
+                "variable": "led_tube_light_1_uom_nos",
+                "value": {
+                  "path": "$.led_tube_light_1_uom_nos"
+                }
+              },
+              {
+                "variable": "led_tube_light_2_uom_nos",
+                "value": {
+                  "path": "$.led_tube_light_2_uom_nos"
+                }
+              },
+              {
+                "variable": "load_side_mcb_conduit_box_uom_nos",
+                "value": {
+                  "path": "$.load_side_mcb_conduit_box_uom_nos"
+                }
+              },
+              {
+                "variable": "main_mcb_uom_nos",
+                "value": {
+                  "path": "$.main_mcb_uom_nos"
+                }
+              },
+              {
+                "variable": "marking_ac_earthing_uom_nos",
+                "value": {
+                  "path": "$.marking_ac_earthing_uom_nos"
+                }
+              },
+              {
+                "variable": "marking_dc_earthing_uom_nos",
+                "value": {
+                  "path": "$.marking_dc_earthing_uom_nos"
+                }
+              },
+              {
+                "variable": "marking_lightning_arrester_uom_nos",
+                "value": {
+                  "path": "$.marking_lightning_arrester_uom_nos"
+                }
+              },
+              {
+                "variable": "mcb_circuit_1_uom_nos",
+                "value": {
+                  "path": "$.mcb_circuit_1_uom_nos"
+                }
+              },
+              {
+                "variable": "mcb_circuit_2_uom_nos",
+                "value": {
+                  "path": "$.mcb_circuit_2_uom_nos"
+                }
+              },
+              {
+                "variable": "mcb_circuit_3_uom_nos",
+                "value": {
+                  "path": "$.mcb_circuit_3_uom_nos"
+                }
+              },
+              {
+                "variable": "mcb_circuit_4_uom_nos",
+                "value": {
+                  "path": "$.mcb_circuit_4_uom_nos"
+                }
+              },
+              {
+                "variable": "mcb_circuit_5_uom_nos",
+                "value": {
+                  "path": "$.mcb_circuit_5_uom_nos"
+                }
+              },
+              {
+                "variable": "metallic_enclosure_uom_nos",
+                "value": {
+                  "path": "$.metallic_enclosure_uom_nos"
+                }
+              },
+              {
+                "variable": "modular_box_blank_plate_dummy_uom_nos",
+                "value": {
+                  "path": "$.modular_box_blank_plate_dummy_uom_nos"
+                }
+              },
+              {
+                "variable": "outdoor_light_arm_uom_nos",
+                "value": {
+                  "path": "$.outdoor_light_arm_uom_nos"
+                }
+              },
+              {
+                "variable": "outdoor_light_auto_control_uom_nos",
+                "value": {
+                  "path": "$.outdoor_light_auto_control_uom_nos"
+                }
+              },
+              {
+                "variable": "pipe_saddle_clamps_uom_nos",
+                "value": {
+                  "path": "$.pipe_saddle_clamps_uom_nos"
+                }
+              },
+              {
+                "variable": "plastic_wall_lug_uom_packs",
+                "value": {
+                  "path": "$.plastic_wall_lug_uom_packs"
+                }
+              },
+              {
+                "variable": "rccb_1_uom_nos",
+                "value": {
+                  "path": "$.rccb_1_uom_nos"
+                }
+              },
+              {
+                "variable": "rccb_2_uom_nos",
+                "value": {
+                  "path": "$.rccb_2_uom_nos"
+                }
+              },
+              {
+                "variable": "rccb_3_uom_nos",
+                "value": {
+                  "path": "$.rccb_3_uom_nos"
+                }
+              },
+              {
+                "variable": "screw_uom_packs",
+                "value": {
+                  "path": "$.screw_uom_packs"
+                }
+              },
+              {
+                "variable": "signboard_danger_uom_nos",
+                "value": {
+                  "path": "$.signboard_danger_uom_nos"
+                }
+              },
+              {
+                "variable": "sld_uom_nos",
+                "value": {
+                  "path": "$.sld_uom_nos"
+                }
+              },
+              {
+                "variable": "socket_modular_uom_nos",
+                "value": {
+                  "path": "$.socket_modular_uom_nos"
+                }
+              },
+              {
+                "variable": "solar_array_junction_box_uom_nos",
+                "value": {
+                  "path": "$.solar_array_junction_box_uom_nos"
+                }
+              },
+              {
+                "variable": "solar_battery_uom_nos",
+                "value": {
+                  "path": "$.solar_battery_uom_nos"
+                }
+              },
+              {
+                "variable": "solar_module_uom_nos",
+                "value": {
+                  "path": "$.solar_module_uom_nos"
+                }
+              },
+              {
+                "variable": "square_box_uom_nos",
+                "value": {
+                  "path": "$.square_box_uom_nos"
+                }
+              },
+              {
+                "variable": "switch_modular_uom_nos",
+                "value": {
+                  "path": "$.switch_modular_uom_nos"
+                }
+              },
+              {
+                "variable": "upvc_conduit_tee_joint_uom_nos",
+                "value": {
+                  "path": "$.upvc_conduit_tee_joint_uom_nos"
+                }
+              },
+              {
+                "variable": "upvc_coupler_white_uom_nos",
+                "value": {
+                  "path": "$.upvc_coupler_white_uom_nos"
+                }
+              },
+              {
+                "variable": "upvc_short_long_elbow_white_uom_nos",
+                "value": {
+                  "path": "$.upvc_short_long_elbow_white_uom_nos"
+                }
+              },
+              {
+                "variable": "wall_mounted_fan_uom_nos",
+                "value": {
+                  "path": "$.wall_mounted_fan_uom_nos"
+                }
               }
             ]
           },
