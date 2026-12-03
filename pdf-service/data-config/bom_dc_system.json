@@ -1600,31 +1600,31 @@
               {
                 "variable": "1_modular_switch_box_with_plate_uom_nos",
                 "value": {
-                  "path": "$.1_modular_switch_box_with_plate_uom_nos"
+                  "path": "$['1_modular_switch_box_with_plate_uom_nos']"
                 }
               },
               {
                 "variable": "2_modular_switch_box_with_plate_uom_nos",
                 "value": {
-                  "path": "$.2_modular_switch_box_with_plate_uom_nos"
+                  "path": "$['2_modular_switch_box_with_plate_uom_nos']"
                 }
               },
               {
                 "variable": "2way_junction_box_uom_nos",
                 "value": {
-                  "path": "$.2way_junction_box_uom_nos"
+                  "path": "$['2way_junction_box_uom_nos']"
                 }
               },
               {
                 "variable": "3_modular_switch_box_with_plate_uom_nos",
                 "value": {
-                  "path": "$.3_modular_switch_box_with_plate_uom_nos"
+                  "path": "$['3_modular_switch_box_with_plate_uom_nos']"
                 }
               },
               {
                 "variable": "3way_junction_box_uom_nos",
                 "value": {
-                  "path": "$.3way_junction_box_uom_nos"
+                  "path": "$['3way_junction_box_uom_nos']"
                 }
               },
               {
