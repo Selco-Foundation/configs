@@ -41,7 +41,7 @@
       {
         "table": {
           "headerRows": 1,
-          "widths": [50, "*", 100, 100, 80],
+          "widths": [50, "*", 100, 100, 40, 60],
           "body": [
             [
               {
@@ -61,6 +61,10 @@
                 "style": "tableHeader"
               },
               {
+                "text": "UoM",
+                "style": "tableHeader"
+              },
+              {
                 "text": "Quantity",
                 "style": "tableHeader"
               }
@@ -70,6 +74,7 @@
               "Solar Module",
               "{{ solar_module_make }}",
               "{{ solar_module_capacity }}",
+              "{{ solar_module_uom_nos }}",
               "{{ solar_module_qty }}"
             ],
             [
@@ -77,6 +82,7 @@
               "Solar Battery",
               "{{ solar_battery_make }}",
               "{{ solar_battery_capacity }}",
+              "{{ solar_battery_uom_nos }}",
               "{{ solar_battery_qty }}"
             ],
             [
@@ -84,6 +90,7 @@
               "Module Mounting structure (MMS)",
               "{{ mms_make }}",
               "{{ mms_capacity }}",
+              "Set",
               "{{ mms_qty }}"
             ],
             [
@@ -91,6 +98,7 @@
               "Solar On-Grid PCU/Inverter",
               "{{ solar_on_grid_pcu_inverter_make }}",
               "{{ solar_on_grid_pcu_inverter_capacity }}",
+              "{{ solar_on_grid_pcu_inverter_uom_nos }}",
               "{{ solar_on_grid_pcu_inverter_qty }}"
             ],
             [
@@ -98,6 +106,7 @@
               "Copper Cable (Red + Black) (Module – Module-AJB) -PV1-F (Solar cables)",
               "{{ module_ajb_pv1f_make }}",
               "{{ module_ajb_pv1f_capacity }}",
+              "Mtrs",
               "{{ module_ajb_pv1f_qty }}"
             ],
             [
@@ -105,6 +114,7 @@
               "Copper Cable (Red + Black) (AJB - Inverter)- (DC Cables)",
               "{{ ajb_inverter_dc_make }}",
               "{{ ajb_inverter_dc_capacity }}",
+              "Mtrs",
               "{{ ajb_inverter_dc_qty }}"
             ],
             [
@@ -112,6 +122,7 @@
               "Copper Cable – 1 (PCU/Inverter to ACDB)",
               "{{ pcu_inverter_acdb_copper_cable_1_make }}",
               "{{ pcu_inverter_acdb_copper_cable_1_capacity }}",
+              "Mtrs",
               "{{ pcu_inverter_acdb_copper_cable_1_qty }}"
             ],
             [
@@ -119,6 +130,7 @@
               "Copper Cable – 2 (ACDB + Solar meter + LT panel + Net meter + Grid)",
               "{{ acdb_solar_meter_lt_panel_net_meter_grid_copper_cable_2_make }}",
               "{{ acdb_solar_meter_lt_panel_net_meter_grid_copper_cable_2_capacity }}",
+              "Mtrs",
               "{{ acdb_solar_meter_lt_panel_net_meter_grid_copper_cable_2_qty }}"
             ],
             [
@@ -126,6 +138,7 @@
               "DC Earthing Cable – 1 (Panels + MMS + AJB)",
               "{{ dc_earthing_cable_1_make }}",
               "{{ dc_earthing_cable_1_capacity }}",
+              "Mtrs",
               "{{ dc_earthing_cable_1_qty }}"
             ],
             [
@@ -133,6 +146,7 @@
               "DC Earthing Cable – 2 (AJB + ACDB + Inverter)",
               "{{ dc_earthing_cable_2_make }}",
               "{{ dc_earthing_cable_2_capacity }}",
+              "Mtrs",
               "{{ dc_earthing_cable_2_qty }}"
             ],
             [
@@ -140,6 +154,7 @@
               "Earthing Cable / Down conductor for Lightning Arrestor",
               "{{ earthing_down_conductor_lightning_arrestor_make }}",
               "{{ earthing_down_conductor_lightning_arrestor_capacity }}",
+              "Mtrs",
               "{{ earthing_down_conductor_lightning_arrestor_qty }}"
             ],
             [
@@ -147,6 +162,7 @@
               "Earthing Kit",
               "{{ earthing_kit_make }}",
               "{{ earthing_kit_capacity }}",
+              "Set",
               "{{ earthing_kit_qty }}"
             ],
             [
@@ -154,6 +170,7 @@
               "Lightning Protection System",
               "{{ lightning_protection_make }}",
               "{{ lightning_protection_capacity }}",
+              "Set",
               "{{ lightning_protection_qty }}"
             ],
             [
@@ -161,6 +178,7 @@
               "ACDB with Relay Contractor + SPD + MCB + Solar Meter",
               "{{ acdb_relay_spd_mcb_solar_meter_make }}",
               "{{ acdb_relay_spd_mcb_solar_meter_capacity }}",
+              "{{ acdb_relay_spd_mcb_solar_meter_uom_nos }}",
               "{{ acdb_relay_spd_mcb_solar_meter_qty }}"
             ],
             [
@@ -168,6 +186,7 @@
               "Solar Array Junction Box with MCB and SPD and String Fuse.",
               "{{ solar_array_junction_box_make }}",
               "{{ solar_array_junction_box_capacity }}",
+              "{{ solar_array_junction_box_uom_nos }}",
               "{{ solar_array_junction_box_qty }}"
             ],
             [
@@ -175,6 +194,7 @@
               "LT Panel with Net-Meter",
               "{{ lt_panel_net_meter_make }}",
               "{{ lt_panel_net_meter_capacity }}",
+              "{{ lt_panel_net_meter_uom_nos }}",
               "{{ lt_panel_net_meter_qty }}"
             ],
             [
@@ -182,6 +202,7 @@
               "Marking for AC earthing with Elevated Plaques (ACDB + Inverter)",
               "{{ marking_ac_earthing_make }}",
               "{{ marking_ac_earthing_capacity }}",
+              "{{ marking_ac_earthing_uom_nos }}",
               "{{ marking_ac_earthing_qty }}"
             ],
             [
@@ -189,6 +210,7 @@
               "Marking for DC earthing with Elevated Plaques (AJB + MMS + Panels)",
               "{{ marking_dc_earthing_make }}",
               "{{ marking_dc_earthing_capacity }}",
+              "{{ marking_dc_earthing_uom_nos }}",
               "{{ marking_dc_earthing_qty }}"
             ],
             [
@@ -196,6 +218,7 @@
               "Marking of Lightning Arrester Earthing with Elevated Plaques",
               "{{ marking_lightning_arrester_make }}",
               "{{ marking_lightning_arrester_capacity }}",
+              "{{ marking_lightning_arrester_uom_nos }}",
               "{{ marking_lightning_arrester_qty }}"
             ],
             [
@@ -203,6 +226,7 @@
               "Single Line Diagram (SLD) for the system",
               "{{ sld_make }}",
               "{{ sld_capacity }}",
+              "{{ sld_uom_nos }}",
               "{{ sld_qty }}"
             ],
             [
@@ -210,6 +234,7 @@
               "Do's and Don'ts Practices Poster (Solar Panels, Battery and Inverter)",
               "{{ dos_donts_poster_make }}",
               "{{ dos_donts_poster_capacity }}",
+              "{{ dos_donts_poster_uom_nos }}",
               "{{ dos_donts_poster_qty }}"
             ],
             [
@@ -217,6 +242,7 @@
               "Signboard for Danger (Electric Shock & High Voltage), No Fire and PASS",
               "{{ signboard_danger_make }}",
               "{{ signboard_danger_capacity }}",
+              "{{ signboard_danger_uom_nos }}",
               "{{ signboard_danger_qty }}"
             ],
             [
@@ -224,6 +250,7 @@
               "Fire Extinguisher",
               "{{ fire_extinguisher_make }}",
               "{{ fire_extinguisher_capacity }}",
+              "{{ fire_extinguisher_uom_nos }}",
               "{{ fire_extinguisher_qty }}"
             ],
             [
@@ -231,6 +258,7 @@
               "Isolator MCBs with PVC case",
               "{{ isolator_mcbs_pvc_case_make }}",
               "{{ isolator_mcbs_pvc_case_capacity }}",
+              "{{ isolator_mcbs_pvc_case_uom_nos }}",
               "{{ isolator_mcbs_pvc_case_qty }}"
             ],
             [
@@ -238,6 +266,7 @@
               "Consumables",
               "{{ consumables_make }}",
               "{{ consumables_capacity }}",
+              "Set",
               "{{ consumables_qty }}"
             ]
           ]

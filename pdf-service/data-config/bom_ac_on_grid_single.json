@@ -1764,6 +1764,90 @@
                     }
                   ]
                 }
+              },
+              {
+                "variable": "acdb_relay_spd_mcb_solar_meter_uom_nos",
+                "value": {
+                  "path": "$.acdb_relay_spd_mcb_solar_meter_uom_nos"
+                }
+              },
+              {
+                "variable": "dos_donts_poster_uom_nos",
+                "value": {
+                  "path": "$.dos_donts_poster_uom_nos"
+                }
+              },
+              {
+                "variable": "fire_extinguisher_uom_nos",
+                "value": {
+                  "path": "$.fire_extinguisher_uom_nos"
+                }
+              },
+              {
+                "variable": "isolator_mcbs_pvc_case_uom_nos",
+                "value": {
+                  "path": "$.isolator_mcbs_pvc_case_uom_nos"
+                }
+              },
+              {
+                "variable": "lt_panel_net_meter_uom_nos",
+                "value": {
+                  "path": "$.lt_panel_net_meter_uom_nos"
+                }
+              },
+              {
+                "variable": "marking_ac_earthing_uom_nos",
+                "value": {
+                  "path": "$.marking_ac_earthing_uom_nos"
+                }
+              },
+              {
+                "variable": "marking_dc_earthing_uom_nos",
+                "value": {
+                  "path": "$.marking_dc_earthing_uom_nos"
+                }
+              },
+              {
+                "variable": "marking_lightning_arrester_uom_nos",
+                "value": {
+                  "path": "$.marking_lightning_arrester_uom_nos"
+                }
+              },
+              {
+                "variable": "signboard_danger_uom_nos",
+                "value": {
+                  "path": "$.signboard_danger_uom_nos"
+                }
+              },
+              {
+                "variable": "sld_uom_nos",
+                "value": {
+                  "path": "$.sld_uom_nos"
+                }
+              },
+              {
+                "variable": "solar_array_junction_box_uom_nos",
+                "value": {
+                  "path": "$.solar_array_junction_box_uom_nos"
+                }
+              },
+              {
+                "variable": "solar_battery_uom_nos",
+                "value": {
+                  "path": "$.solar_battery_uom_nos"
+                }
+              },
+              {
+                "variable": "solar_module_uom_nos",
+                "value": {
+                  "path": "$.solar_module_uom_nos"
+                }
+              },
+              {
+                "variable": "solar_on_grid_pcu_inverter_uom_nos",
+                "value": {
+                  "path": "$.solar_on_grid_pcu_inverter_uom_nos"
+                }
               }
             ]
           },
