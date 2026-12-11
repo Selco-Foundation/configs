@@ -80,6 +80,12 @@
                 }
               },
               {
+                "variable": "invoiceNumber",
+                "value": {
+                  "path": "$.invoiceNumber"
+                }
+              },
+              {
                 "variable": "health_facility_name",
                 "value": {
                   "path": "$.health_facility_name"

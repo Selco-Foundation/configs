@@ -74,6 +74,12 @@
                 }
               },
               {
+                "variable": "invoiceNumber",
+                "value": {
+                  "path": "$.invoiceNumber"
+                }
+              },
+              {
                 "variable": "project_block",
                 "value": {
                   "path": "$.project_block"

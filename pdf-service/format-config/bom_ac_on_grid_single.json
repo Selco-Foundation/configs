@@ -30,7 +30,7 @@
             ],
             [
               { "text": "Facility Type: {{facility_type}}" },
-              { "text": "" }
+              { "text": "Invoice Number: {{invoiceNumber}}" }
             ]
           ]
         },
