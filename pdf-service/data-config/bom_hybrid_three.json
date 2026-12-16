@@ -80,6 +80,12 @@
                 }
               },
               {
+                "variable": "invoiceNumber",
+                "value": {
+                  "path": "$.invoiceNumber"
+                }
+              },
+              {
                 "variable": "health_facility_name",
                 "value": {
                   "path": "$.health_facility_name"
@@ -4008,9 +4014,21 @@
                 }
               },
               {
+                "variable": "installation_image_1_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-1')].naText"
+                }
+              },
+              {
                 "variable": "installation_image_2_title",
                 "value": {
                   "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-2')].documentName"
+                }
+              },
+              {
+                "variable": "installation_image_2_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-2')].naText"
                 }
               },
               {
@@ -4020,9 +4038,21 @@
                 }
               },
               {
+                "variable": "installation_image_3_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-3')].naText"
+                }
+              },
+              {
                 "variable": "installation_image_4_title",
                 "value": {
                   "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-4')].documentName"
+                }
+              },
+              {
+                "variable": "installation_image_4_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-4')].naText"
                 }
               },
               {
@@ -4032,9 +4062,21 @@
                 }
               },
               {
+                "variable": "installation_image_5_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-5')].naText"
+                }
+              },
+              {
                 "variable": "installation_image_6_title",
                 "value": {
                   "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-6')].documentName"
+                }
+              },
+              {
+                "variable": "installation_image_6_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-6')].naText"
                 }
               },
               {
@@ -4044,9 +4086,21 @@
                 }
               },
               {
+                "variable": "installation_image_7_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-7')].naText"
+                }
+              },
+              {
                 "variable": "installation_image_8_title",
                 "value": {
                   "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-8')].documentName"
+                }
+              },
+              {
+                "variable": "installation_image_8_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-8')].naText"
                 }
               },
               {
@@ -4056,9 +4110,21 @@
                 }
               },
               {
+                "variable": "installation_image_9_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-9')].naText"
+                }
+              },
+              {
                 "variable": "installation_image_10_title",
                 "value": {
                   "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-10')].documentName"
+                }
+              },
+              {
+                "variable": "installation_image_10_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-10')].naText"
                 }
               },
               {
@@ -4068,9 +4134,21 @@
                 }
               },
               {
+                "variable": "installation_image_11_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-11')].naText"
+                }
+              },
+              {
                 "variable": "installation_image_12_title",
                 "value": {
                   "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-12')].documentName"
+                }
+              },
+              {
+                "variable": "installation_image_12_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-12')].naText"
                 }
               },
               {
@@ -4080,9 +4158,21 @@
                 }
               },
               {
+                "variable": "installation_image_13_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-13')].naText"
+                }
+              },
+              {
                 "variable": "installation_image_14_title",
                 "value": {
                   "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-14')].documentName"
+                }
+              },
+              {
+                "variable": "installation_image_14_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-14')].naText"
                 }
               },
               {
@@ -4092,9 +4182,21 @@
                 }
               },
               {
+                "variable": "installation_image_15_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-15')].naText"
+                }
+              },
+              {
                 "variable": "installation_image_16_title",
                 "value": {
                   "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-16')].documentName"
+                }
+              },
+              {
+                "variable": "installation_image_16_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-16')].naText"
                 }
               },
               {
@@ -4104,9 +4206,21 @@
                 }
               },
               {
+                "variable": "installation_image_17_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-17')].naText"
+                }
+              },
+              {
                 "variable": "installation_image_18_title",
                 "value": {
                   "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-18')].documentName"
+                }
+              },
+              {
+                "variable": "installation_image_18_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-18')].naText"
                 }
               },
               {
@@ -4116,9 +4230,21 @@
                 }
               },
               {
+                "variable": "installation_image_19_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-19')].naText"
+                }
+              },
+              {
                 "variable": "installation_image_20_title",
                 "value": {
                   "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-20')].documentName"
+                }
+              },
+              {
+                "variable": "installation_image_20_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-20')].naText"
                 }
               },
               {
@@ -4128,9 +4254,21 @@
                 }
               },
               {
+                "variable": "installation_image_21_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-21')].naText"
+                }
+              },
+              {
                 "variable": "installation_image_22_title",
                 "value": {
                   "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-22')].documentName"
+                }
+              },
+              {
+                "variable": "installation_image_22_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-22')].naText"
                 }
               },
               {
@@ -4140,9 +4278,21 @@
                 }
               },
               {
+                "variable": "installation_image_23_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-23')].naText"
+                }
+              },
+              {
                 "variable": "installation_image_24_title",
                 "value": {
                   "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-24')].documentName"
+                }
+              },
+              {
+                "variable": "installation_image_24_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-24')].naText"
                 }
               },
               {
@@ -4152,9 +4302,21 @@
                 }
               },
               {
+                "variable": "installation_image_25_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-25')].naText"
+                }
+              },
+              {
                 "variable": "installation_image_26_title",
                 "value": {
                   "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-26')].documentName"
+                }
+              },
+              {
+                "variable": "installation_image_26_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-26')].naText"
                 }
               },
               {
@@ -4164,15 +4326,33 @@
                 }
               },
               {
+                "variable": "installation_image_27_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-27')].naText"
+                }
+              },
+              {
                 "variable": "installation_image_28_title",
                 "value": {
                   "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-28')].documentName"
                 }
               },
               {
+                "variable": "installation_image_28_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-28')].naText"
+                }
+              },
+              {
                 "variable": "installation_image_29_title",
                 "value": {
                   "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-29')].documentName"
+                }
+              },
+              {
+                "variable": "installation_image_29_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-29')].naText"
                 }
               }
             ]
