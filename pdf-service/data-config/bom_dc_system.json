@@ -1848,9 +1848,21 @@
                 }
               },
               {
+                "variable": "installation_image_1_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-1')].naText"
+                }
+              },
+              {
                 "variable": "installation_image_2_title",
                 "value": {
                   "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-2')].documentName"
+                }
+              },
+              {
+                "variable": "installation_image_2_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-2')].naText"
                 }
               },
               {
@@ -1860,9 +1872,21 @@
                 }
               },
               {
+                "variable": "installation_image_3_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-3')].naText"
+                }
+              },
+              {
                 "variable": "installation_image_4_title",
                 "value": {
                   "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-4')].documentName"
+                }
+              },
+              {
+                "variable": "installation_image_4_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-4')].naText"
                 }
               },
               {
@@ -1872,9 +1896,21 @@
                 }
               },
               {
+                "variable": "installation_image_5_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-5')].naText"
+                }
+              },
+              {
                 "variable": "installation_image_6_title",
                 "value": {
                   "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-6')].documentName"
+                }
+              },
+              {
+                "variable": "installation_image_6_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-6')].naText"
                 }
               },
               {
@@ -1884,9 +1920,21 @@
                 }
               },
               {
+                "variable": "installation_image_7_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-7')].naText"
+                }
+              },
+              {
                 "variable": "installation_image_8_title",
                 "value": {
                   "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-8')].documentName"
+                }
+              },
+              {
+                "variable": "installation_image_8_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-8')].naText"
                 }
               },
               {
@@ -1896,15 +1944,33 @@
                 }
               },
               {
+                "variable": "installation_image_9_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-9')].naText"
+                }
+              },
+              {
                 "variable": "installation_image_10_title",
                 "value": {
                   "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-10')].documentName"
                 }
               },
               {
+                "variable": "installation_image_10_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-10')].naText"
+                }
+              },
+              {
                 "variable": "installation_image_11_title",
                 "value": {
                   "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-11')].documentName"
+                }
+              },
+              {
+                "variable": "installation_image_11_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-11')].naText"
                 }
               }
             ]
