@@ -657,6 +657,8 @@ ServiceMaps:
                 outJsonPath: $.Data.total_tickets
               - inJsonPath: $.openTickets
                 outJsonPath: $.Data.open_tickets
+              - inJsonPath: $.onHoldTickets
+                outJsonPath: $.Data.on_hold_tickets
               - inJsonPath: $.closedTickets
                 outJsonPath: $.Data.closed_tickets
               - inJsonPath: $.solarPanelStatus
