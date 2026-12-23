@@ -44,30 +44,12 @@
           "widths": [50, "*", 100, 100, 40, 60],
           "body": [
             [
-              {
-                "text": "Sl. No.",
-                "style": "tableHeader"
-              },
-              {
-                "text": "Product",
-                "style": "tableHeader"
-              },
-              {
-                "text": "Make",
-                "style": "tableHeader"
-              },
-              {
-                "text": "Capacity",
-                "style": "tableHeader"
-              },
-              {
-                "text": "UoM",
-                "style": "tableHeader"
-              },
-              {
-                "text": "Quantity",
-                "style": "tableHeader"
-              }
+              { "text": "Sl. No.", "style": "tableHeader" },
+              { "text": "Product", "style": "tableHeader" },
+              { "text": "Make", "style": "tableHeader" },
+              { "text": "Capacity", "style": "tableHeader" },
+              { "text": "UoM", "style": "tableHeader" },
+              { "text": "Quantity", "style": "tableHeader" }
             ],
             [
               "1",
@@ -79,14 +61,6 @@
             ],
             [
               "2",
-              "Solar Battery",
-              "{{ solar_battery_make }}",
-              "{{ solar_battery_capacity }}",
-              "{{ solar_battery_uom_nos }}",
-              "{{ solar_battery_qty }}"
-            ],
-            [
-              "3",
               "Module Mounting structure (MMS)",
               "{{ mms_make }}",
               "{{ mms_capacity }}",
@@ -94,7 +68,7 @@
               "{{ mms_qty }}"
             ],
             [
-              "4",
+              "3",
               "Solar On-Grid PCU/Inverter",
               "{{ solar_on_grid_pcu_inverter_make }}",
               "{{ solar_on_grid_pcu_inverter_capacity }}",
@@ -102,7 +76,7 @@
               "{{ solar_on_grid_pcu_inverter_qty }}"
             ],
             [
-              "5",
+              "4",
               "Copper Cable (Red + Black) (Module – Module-AJB) -PV1-F (Solar cables)",
               "{{ module_ajb_pv1f_make }}",
               "{{ module_ajb_pv1f_capacity }}",
@@ -110,7 +84,7 @@
               "{{ module_ajb_pv1f_qty }}"
             ],
             [
-              "6",
+              "5",
               "Copper Cable (Red + Black) (AJB - Inverter)- (DC Cables)",
               "{{ ajb_inverter_dc_make }}",
               "{{ ajb_inverter_dc_capacity }}",
@@ -118,44 +92,52 @@
               "{{ ajb_inverter_dc_qty }}"
             ],
             [
-              "7",
-              "Copper Cable – 1 (PCU/Inverter to ACDB)",
+              "6",
+              "Copper Cable – 1 (PCU/Inverter to GIPB)",
               "{{ pcu_inverter_acdb_copper_cable_1_make }}",
               "{{ pcu_inverter_acdb_copper_cable_1_capacity }}",
               "Mtrs",
               "{{ pcu_inverter_acdb_copper_cable_1_qty }}"
             ],
             [
-              "8",
-              "Copper Cable – 2 (ACDB + Solar meter + LT panel + Net meter + Grid)",
+              "7",
+              "Copper Cable – 2 (GIPB – LT/HT Panel)",
               "{{ acdb_solar_meter_lt_panel_net_meter_grid_copper_cable_2_make }}",
               "{{ acdb_solar_meter_lt_panel_net_meter_grid_copper_cable_2_capacity }}",
               "Mtrs",
               "{{ acdb_solar_meter_lt_panel_net_meter_grid_copper_cable_2_qty }}"
             ],
             [
-              "9",
-              "DC Earthing Cable – 1 (Panels + MMS + AJB)",
+              "8",
+              "Copper Earthing Cable – 1 (Panels + MMS)",
               "{{ dc_earthing_cable_1_make }}",
               "{{ dc_earthing_cable_1_capacity }}",
               "Mtrs",
               "{{ dc_earthing_cable_1_qty }}"
             ],
             [
-              "10",
-              "DC Earthing Cable – 2 (AJB + ACDB + Inverter)",
+              "9",
+              "Copper Earthing Cable – 2 (AJB + GIPB + Inverter)",
               "{{ dc_earthing_cable_2_make }}",
               "{{ dc_earthing_cable_2_capacity }}",
               "Mtrs",
               "{{ dc_earthing_cable_2_qty }}"
             ],
             [
-              "11",
-              "Earthing Cable / Down conductor for Lightning Arrestor",
+              "10",
+              "Aluminium Earthing Cable / Down conductor for Lightning Arrestor",
               "{{ earthing_down_conductor_lightning_arrestor_make }}",
               "{{ earthing_down_conductor_lightning_arrestor_capacity }}",
               "Mtrs",
               "{{ earthing_down_conductor_lightning_arrestor_qty }}"
+            ],
+            [
+              "11",
+              "GI Strip for Lightning Arrestor",
+              "{{ gi_strip_lightning_arrestor_make }}",
+              "{{ gi_strip_lightning_arrestor_capacity }}",
+              "Mtrs",
+              "{{ gi_strip_lightning_arrestor_qty }}"
             ],
             [
               "12",
@@ -175,7 +157,7 @@
             ],
             [
               "14",
-              "ACDB with Relay Contractor + SPD + MCB + Solar Meter",
+              "GIPB with Relay Contractor + SPD + MCB + Solar Meter",
               "{{ acdb_relay_spd_mcb_solar_meter_make }}",
               "{{ acdb_relay_spd_mcb_solar_meter_capacity }}",
               "{{ acdb_relay_spd_mcb_solar_meter_uom_nos }}",
@@ -191,30 +173,22 @@
             ],
             [
               "16",
-              "LT Panel with Net-Meter",
-              "{{ lt_panel_net_meter_make }}",
-              "{{ lt_panel_net_meter_capacity }}",
-              "{{ lt_panel_net_meter_uom_nos }}",
-              "{{ lt_panel_net_meter_qty }}"
+              "LT/HT Panel",
+              "{{ lt_ht_panel_make }}",
+              "{{ lt_ht_panel_capacity }}",
+              "{{ lt_ht_panel_uom_nos }}",
+              "{{ lt_ht_panel_qty }}"
             ],
             [
               "17",
-              "Marking for AC earthing with Elevated Plaques (ACDB + Inverter)",
-              "{{ marking_ac_earthing_make }}",
-              "{{ marking_ac_earthing_capacity }}",
-              "{{ marking_ac_earthing_uom_nos }}",
-              "{{ marking_ac_earthing_qty }}"
+              "Net Meter",
+              "{{ net_meter_make }}",
+              "{{ net_meter_capacity }}",
+              "{{ net_meter_uom_nos }}",
+              "{{ net_meter_qty }}"
             ],
             [
               "18",
-              "Marking for DC earthing with Elevated Plaques (AJB + MMS + Panels)",
-              "{{ marking_dc_earthing_make }}",
-              "{{ marking_dc_earthing_capacity }}",
-              "{{ marking_dc_earthing_uom_nos }}",
-              "{{ marking_dc_earthing_qty }}"
-            ],
-            [
-              "19",
               "Marking of Lightning Arrester Earthing with Elevated Plaques",
               "{{ marking_lightning_arrester_make }}",
               "{{ marking_lightning_arrester_capacity }}",
@@ -222,7 +196,23 @@
               "{{ marking_lightning_arrester_qty }}"
             ],
             [
+              "19",
+              "Marking for DC earthing with Elevated Plaques (AJB + MMS + Panels)",
+              "{{ marking_dc_earthing_make }}",
+              "{{ marking_dc_earthing_capacity }}",
+              "{{ marking_dc_earthing_uom_nos }}",
+              "{{ marking_dc_earthing_qty }}"
+            ],
+            [
               "20",
+              "Marking for AC earthing with Elevated Plaques (GIPB + Inverter)",
+              "{{ marking_ac_earthing_make }}",
+              "{{ marking_ac_earthing_capacity }}",
+              "{{ marking_ac_earthing_uom_nos }}",
+              "{{ marking_ac_earthing_qty }}"
+            ],
+            [
+              "21",
               "Single Line Diagram (SLD) for the system",
               "{{ sld_make }}",
               "{{ sld_capacity }}",
@@ -230,15 +220,15 @@
               "{{ sld_qty }}"
             ],
             [
-              "21",
-              "Do's and Don'ts Practices Poster (Solar Panels, Battery and Inverter)",
+              "22",
+              "Do's and Don'ts Practices Poster (Solar Panels and Inverter)",
               "{{ dos_donts_poster_make }}",
               "{{ dos_donts_poster_capacity }}",
               "{{ dos_donts_poster_uom_nos }}",
               "{{ dos_donts_poster_qty }}"
             ],
             [
-              "22",
+              "23",
               "Signboard for Danger (Electric Shock & High Voltage), No Fire and PASS",
               "{{ signboard_danger_make }}",
               "{{ signboard_danger_capacity }}",
@@ -246,20 +236,12 @@
               "{{ signboard_danger_qty }}"
             ],
             [
-              "23",
+              "24",
               "Fire Extinguisher",
               "{{ fire_extinguisher_make }}",
               "{{ fire_extinguisher_capacity }}",
               "{{ fire_extinguisher_uom_nos }}",
               "{{ fire_extinguisher_qty }}"
-            ],
-            [
-              "24",
-              "Isolator MCBs with PVC case",
-              "{{ isolator_mcbs_pvc_case_make }}",
-              "{{ isolator_mcbs_pvc_case_capacity }}",
-              "{{ isolator_mcbs_pvc_case_uom_nos }}",
-              "{{ isolator_mcbs_pvc_case_qty }}"
             ],
             [
               "25",
@@ -583,38 +565,24 @@
           "widths": [100, 100, 50],
           "body": [
             [
-              {
-                "text": "Number of PCUs/Inverters:",
-                "style": "tableHeader"
-              },
-              {
-                "text": "{{ongrid_no_of_pcus_inverters}}"
-              },
-              {
-                "text": ""
-              }
+              { "text": "Number of PCUs/Inverters:", "style": "tableHeader" },
+              { "text": "{{ongrid_no_of_pcus_inverters}}" },
+              { "text": "" }
             ],
             [
               "Ratings of each PCU/Inverter",
-              "kVA: {{ongrid_each_pcu_rating_kva}}",
+              "kW: {{ongrid_each_pcu_rating_kw}}",
               "Phase: {{ongrid_each_pcu_rating_phase}}"
             ],
             [
-              "Total capacity of the PCU/Inverter(kVA)",
-              "kVA: {{ongrid_total_pcu_capacity_kva}}",
+              "Total capacity of the PCU/Inverter (kW)",
+              "kW: {{ongrid_total_pcu_capacity_kw}}",
               "Phase: {{ongrid_total_pcu_capacity_phase}}"
             ],
             [
-              {
-                "text": "Number of MPPT's:",
-                "style": "tableHeader"
-              },
-              {
-                "text": "{{ongrid_no_of_mppts}}"
-              },
-              {
-                "text": ""
-              }
+              { "text": "Number of MPPT's:", "style": "tableHeader" },
+              { "text": "{{ongrid_no_of_mppts}}" },
+              { "text": "" }
             ]
           ]
         },
@@ -653,33 +621,24 @@
           "headerRows": 1,
           "body": [
             [
-              {
-                "text": "Particulars",
-                "style": "tableHeader"
-              },
-              {
-                "text": "Measured Value",
-                "style": "tableHeader"
-              },
-              {
-                "text": "Unit",
-                "style": "tableHeader"
-              }
+              { "text": "Particulars", "style": "tableHeader" },
+              { "text": "Measured Value", "style": "tableHeader" },
+              { "text": "Unit", "style": "tableHeader" }
             ],
             [
-              "Load voltage/Inverter output voltage",
+              "PCU/Inverter output voltage",
               "{{ongrid_1ph_load_voltage_mv}}",
-              "{{ongrid_1ph_load_voltage_uom}}"
+              "V"
             ],
             [
-              "Inverter output frequency",
+              "PCU/Inverter output frequency",
               "{{ongrid_1ph_output_frequency_mv}}",
-              "{{ongrid_1ph_output_frequency_uom}}"
+              "Hz"
             ],
             [
-              "Inverter output power",
+              "PCU/Inverter output power",
               "{{ongrid_1ph_output_power_mv}}",
-              "{{ongrid_1ph_output_power_uom}}"
+              "W"
             ]
           ]
         },
@@ -694,93 +653,69 @@
           "headerRows": 1,
           "body": [
             [
-              {
-                "text": "Particulars",
-                "style": "tableHeader"
-              },
-              {
-                "text": "Measured Value",
-                "style": "tableHeader"
-              },
-              {
-                "text": "Unit",
-                "style": "tableHeader"
-              }
+              { "text": "Particulars", "style": "tableHeader" },
+              { "text": "Measured Value", "style": "tableHeader" },
+              { "text": "Unit", "style": "tableHeader" }
             ],
             [
-              "Load voltage/Inverter output voltage(R phase & Neutral)",
+              "PCU/Inverter output voltage (R phase & Neutral)",
               "{{ ongrid_3ph_r_phase_neutral_mv }}",
-              "{{ ongrid_3ph_r_phase_neutral_uom }}"
+              "V"
             ],
             [
-              "Inverter output frequency(R phase & Neutral)",
+              "PCU/Inverter output frequency (R phase & Neutral)",
               "{{ ongrid_3ph_r_phase_neutral_freq_mv }}",
-              "{{ ongrid_3ph_r_phase_neutral_freq_uom }}"
+              "Hz"
             ],
             [
-              "Inverter output current at full load(R phase & Neutral)",
+              "PCU/Inverter output current at full load (R phase & Neutral)",
               "{{ ongrid_3ph_r_phase_neutral_current_mv }}",
-              "{{ ongrid_3ph_r_phase_neutral_current_uom }}"
+              "A"
             ],
             [
-              "Load voltage/Inverter output voltage(Y phase & Neutral)",
+              "PCU/Inverter output voltage (Y phase & Neutral)",
               "{{ ongrid_3ph_y_phase_neutral_mv }}",
-              "{{ ongrid_3ph_y_phase_neutral_uom }}"
+              "V"
             ],
             [
-              "Inverter output frequency(Y phase & Neutral)",
+              "PCU/Inverter output frequency (Y phase & Neutral)",
               "{{ ongrid_3ph_y_phase_neutral_freq_mv }}",
-              "{{ ongrid_3ph_y_phase_neutral_freq_uom }}"
+              "Hz"
             ],
             [
-              "Inverter output current at full load(Y phase & Neutral)",
+              "PCU/Inverter output current at full load (Y phase & Neutral)",
               "{{ ongrid_3ph_y_phase_neutral_current_mv }}",
-              "{{ ongrid_3ph_y_phase_neutral_current_uom }}"
+              "A"
             ],
             [
-              "Load voltage/Inverter output voltage(B phase & Neutral)",
+              "PCU/Inverter output voltage (B phase & Neutral)",
               "{{ ongrid_3ph_b_phase_neutral_mv }}",
-              "{{ ongrid_3ph_b_phase_neutral_uom }}"
+              "V"
             ],
             [
-              "Inverter output frequency(B phase & Neutral)",
+              "PCU/Inverter output frequency (B phase & Neutral)",
               "{{ ongrid_3ph_b_phase_neutral_freq_mv }}",
-              "{{ ongrid_3ph_b_phase_neutral_freq_uom }}"
+              "Hz"
             ],
             [
-              "Inverter output current at full load(B phase & Neutral)",
+              "PCU/Inverter output current at full load (B phase & Neutral)",
               "{{ ongrid_3ph_b_phase_neutral_current_mv }}",
-              "{{ ongrid_3ph_b_phase_neutral_current_uom }}"
+              "A"
             ],
             [
-              "Inverter output voltage(R & Y phase)",
+              "PCU/Inverter output voltage (R & Y phase)",
               "{{ ongrid_3ph_r_y_phase_voltage_mv }}",
-              "{{ ongrid_3ph_r_y_phase_voltage_uom }}"
+              "V"
             ],
             [
-              "Inverter output frequency(R & Y phase)",
-              "{{ ongrid_3ph_r_y_phase_freq_mv }}",
-              "{{ ongrid_3ph_r_y_phase_freq_uom }}"
-            ],
-            [
-              "Inverter output voltage(R & B phase)",
+              "PCU/Inverter output voltage (R & B phase)",
               "{{ ongrid_3ph_r_b_phase_voltage_mv }}",
-              "{{ ongrid_3ph_r_b_phase_voltage_uom }}"
+              "V"
             ],
             [
-              "Inverter output frequency(R & B phase)",
-              "{{ ongrid_3ph_r_b_phase_freq_mv }}",
-              "{{ ongrid_3ph_r_b_phase_freq_uom }}"
-            ],
-            [
-              "Inverter output voltage(Y & B phase)",
+              "PCU/Inverter output voltage (Y & B phase)",
               "{{ ongrid_3ph_y_b_phase_voltage_mv }}",
-              "{{ ongrid_3ph_y_b_phase_voltage_uom }}"
-            ],
-            [
-              "Inverter output frequency(Y & B phase)",
-              "{{ ongrid_3ph_y_b_phase_freq_mv }}",
-              "{{ ongrid_3ph_y_b_phase_freq_uom }}"
+              "V"
             ]
           ]
         },
@@ -888,31 +823,37 @@
               "PCU/Inverter PCU Output (R-Y-B-N)",
               "{{ongrid_pcu_output_rybn_status}}"
             ],
-            ["ACDB-1 PCU (R-Y-B-N)", "{{ongrid_acdb1_pcu_rybn_status}}"],
-            ["ACDB-1 ACDB-1 (R-Y-B-N)", "{{ongrid_acdb1_rybn_status}}"],
             [
-              "Solar Check Meter ACDB-1 (R-Y-B-N)",
-              "{{ongrid_solar_check_meter_acdb1_rybn_status}}"
+              "GIPB PCU Output (R-Y-B-N)",
+              "{{ongrid_gipb_pcu_output_rybn_status}}"
             ],
             [
-              "Solar Check Meter Solar Check Meter (R-Y-B-N)",
-              "{{ongrid_solar_check_meter_rybn_status}}"
+              "GIPB Solar Meter (R-Y-B-N)",
+              "{{ongrid_gipb_solar_meter_rybn_status}}"
             ],
             [
-              "LT Panel Solar Check Meter (R-Y-B-N)",
-              "{{ongrid_lt_panel_solar_check_meter_rybn_status}}"
+              "Solar Meter GIPB (R-Y-B-N)",
+              "{{ongrid_solar_meter_gipb_rybn_status}}"
             ],
             [
-              "LT Panel Bi-Directional Meter (R-Y-B-N)",
-              "{{ongrid_lt_panel_bidirectional_meter_rybn_status}}"
+              "Solar Meter Net Meter (R-Y-B-N)",
+              "{{ongrid_solar_meter_net_meter_rybn_status}}"
             ],
             [
-              "Bi-Directional Meter ACDB-2 (R-Y-B-N)",
-              "{{ongrid_bidirectional_meter_acdb2_rybn_status}}"
+              "Net Meter Solar Meter (R-Y-B-N)",
+              "{{ongrid_net_meter_solar_meter_rybn_status}}"
             ],
             [
-              "Bi-Directional Meter Grid (R-Y-B-N)",
-              "{{ongrid_bidirectional_meter_grid_rybn_status}}"
+              "Net Meter LT/HT Panel (R-Y-B-N)",
+              "{{ongrid_net_meter_lt_ht_panel_rybn_status}}"
+            ],
+            [
+              "LT/HT Panel Net Meter (R-Y-B-N)",
+              "{{ongrid_lt_ht_panel_net_meter_rybn_status}}"
+            ],
+            [
+              "LT/HT Panel Main Grid (R-Y-B-N)",
+              "{{ongrid_lt_ht_panel_main_grid_rybn_status}}"
             ]
           ]
         },
@@ -943,22 +884,22 @@
             [
               "DC Earthing",
               "{{ongrid_earth_pit_dc_earthing_mv}}",
-              "{{ongrid_earth_pit_dc_earthing_uom}}"
+              "Ω"
             ],
             [
               "AC Earthing",
               "{{ongrid_earth_pit_ac_earthing_mv}}",
-              "{{ongrid_earth_pit_ac_earthing_uom}}"
+              "Ω"
             ],
             [
               "Lightning arrester-1",
               "{{ongrid_earth_pit_lightning_arrester_1_mv}}",
-              "{{ongrid_earth_pit_lightning_arrester_1_uom}}"
+              "Ω"
             ],
             [
               "Lightning arrester-2",
               "{{ongrid_earth_pit_lightning_arrester_2_mv}}",
-              "{{ongrid_earth_pit_lightning_arrester_2_uom}}"
+              "Ω"
             ]
           ]
         },
@@ -973,63 +914,43 @@
           "headerRows": 1,
           "body": [
             [
-              {
-                "text": "Particulars",
-                "style": "tableHeader"
-              },
-              {
-                "text": "Measured Value",
-                "style": "tableHeader"
-              },
-              {
-                "text": "Unit",
-                "style": "tableHeader"
-              }
+              { "text": "Particulars", "style": "tableHeader" },
+              { "text": "Measured Value", "style": "tableHeader" },
+              { "text": "Unit", "style": "tableHeader" }
             ],
             [
               "DC side Panel - Panel:",
               "{{ongrid_continuity_panel_panel_mv}}",
               "Ω"
             ],
-            ["DC side Panel - MMS:", "{{ongrid_continuity_panel_mms_mv}}", "Ω"],
+            [
+              "DC side Panel - MMS:",
+              "{{ongrid_continuity_panel_mms_mv}}",
+              "Ω"
+            ],
             ["DC side MMS - AJB:", "{{ongrid_continuity_mms_ajb_mv}}", "Ω"],
             [
-              "DC side AJB - Busbar:",
+              "DC side AJB – Busbar (MET):",
               "{{ongrid_continuity_ajb_busbar_mv}}",
               "Ω"
             ],
             [
-              "DC side Busbar - Earth pit:",
+              "DC side Busbar (MET) - Earth pit:",
               "{{ongrid_continuity_busbar_earth_pit_dc_mv}}",
               "Ω"
             ],
             [
-              "AC side Inverter - Busbar:",
+              "AC side Inverter – Busbar (MET):",
               "{{ongrid_continuity_inverter_busbar_mv}}",
               "Ω"
             ],
             [
-              "AC side ACDB - Busbar:",
+              "AC side GIPB – Busbar (MET):",
               "{{ongrid_continuity_acdb_busbar_mv}}",
               "Ω"
             ],
             [
-              "AC side LT Panel - Busbar:",
-              "{{ongrid_continuity_lt_panel_busbar_mv}}",
-              "Ω"
-            ],
-            [
-              "AC side Loads - Busbar:",
-              "{{ongrid_continuity_loads_busbar_mv}}",
-              "Ω"
-            ],
-            [
-              "AC side CO Switch - Busbar:",
-              "{{ongrid_continuity_co_switch_busbar_mv}}",
-              "Ω"
-            ],
-            [
-              "AC side Busbar - Earth pit:",
+              "AC side Busbar (MET) - Earth pit:",
               "{{ongrid_continuity_busbar_earth_pit_ac_mv}}",
               "Ω"
             ],
@@ -1077,381 +998,74 @@
         },
         "layout": ""
       },
-      {
-        "text": "Isolator & Breaker functionality check",
-        "style": "tableHeader"
-      },
+      { "text": "Breaker functionality check", "style": "tableHeader" },
       {
         "table": {
           "widths": ["70%", "30%"],
           "body": [
             [
               {
-                "text": "PV Line-1 & PCU MCB Isolator Voltage in ON position (Volts):"
+                "text": "GIPB Contactor 2 Pole Voltage in ON position (Volts):"
               },
-              {
-                "text": "{{ongrid_pv_line_1_pcu_mcb_on_voltage}}"
-              }
+              { "text": "{{ongrid_gipb_contactor_2_pole_on_voltage}}" }
             ],
             [
               {
-                "text": "PV Line-1 & PCU MCB Isolator Voltage in OFF position (Volts):"
+                "text": "GIPB Contactor 2 Pole Voltage in OFF position (Volts):"
               },
-              {
-                "text": "{{ongrid_pv_line_1_pcu_mcb_off_voltage}}"
-              }
+              { "text": "{{ongrid_gipb_contactor_2_pole_off_voltage}}" }
             ],
             [
               {
-                "text": "PV Line-2 & PCU MCB Isolator Voltage in ON position (Volts):"
+                "text": "GIPB Contactor 4 Pole Voltage in ON position (Volts):"
               },
-              {
-                "text": "{{ongrid_pv_line_2_pcu_mcb_on_voltage}}"
-              }
+              { "text": "{{ongrid_gipb_contactor_4_pole_on_voltage}}" }
             ],
             [
               {
-                "text": "PV Line-2 & PCU MCB Isolator Voltage in OFF position (Volts):"
+                "text": "GIPB Contactor 4 Pole Voltage in OFF position (Volts):"
               },
-              {
-                "text": "{{ongrid_pv_line_2_pcu_mcb_off_voltage}}"
-              }
+              { "text": "{{ongrid_gipb_contactor_4_pole_off_voltage}}" }
+            ],
+            [
+              { "text": "GIPB MCB 2 Pole Voltage in ON position (Volts):" },
+              { "text": "{{ongrid_gipb_mcb_2_pole_on_voltage}}" }
+            ],
+            [
+              { "text": "GIPB MCB 2 Pole Voltage in OFF position (Volts):" },
+              { "text": "{{ongrid_gipb_mcb_2_pole_off_voltage}}" }
+            ],
+            [
+              { "text": "GIPB MCB 4 Pole Voltage in ON position (Volts):" },
+              { "text": "{{ongrid_gipb_mcb_4_pole_on_voltage}}" }
+            ],
+            [
+              { "text": "GIPB MCB 4 Pole Voltage in OFF position (Volts):" },
+              { "text": "{{ongrid_gipb_mcb_4_pole_off_voltage}}" }
             ],
             [
               {
-                "text": "PV Line-3 & PCU MCB Isolator Voltage in ON position (Volts):"
+                "text": "LT/HT Panel Main MCB 2 Pole Voltage in ON position (Volts):"
               },
-              {
-                "text": "{{ongrid_pv_line_3_pcu_mcb_on_voltage}}"
-              }
+              { "text": "{{ongrid_lt_ht_panel_main_mcb_2_pole_on_voltage}}" }
             ],
             [
               {
-                "text": "PV Line-3 & PCU MCB Isolator Voltage in OFF position (Volts):"
+                "text": "LT/HT Panel Main MCB 2 Pole Voltage in OFF position (Volts):"
               },
-              {
-                "text": "{{ongrid_pv_line_3_pcu_mcb_off_voltage}}"
-              }
+              { "text": "{{ongrid_lt_ht_panel_main_mcb_2_pole_off_voltage}}" }
             ],
             [
               {
-                "text": "PV Line-4 & PCU MCB Isolator Voltage in ON position (Volts):"
+                "text": "LT/HT Panel Main MCB 4 Pole Voltage in ON position (Volts):"
               },
-              {
-                "text": "{{ongrid_pv_line_4_pcu_mcb_on_voltage}}"
-              }
+              { "text": "{{ongrid_lt_ht_panel_main_mcb_4_pole_on_voltage}}" }
             ],
             [
               {
-                "text": "PV Line-4 & PCU MCB Isolator Voltage in OFF position (Volts):"
+                "text": "LT/HT Panel Main MCB 4 Pole Voltage in OFF position (Volts):"
               },
-              {
-                "text": "{{ongrid_pv_line_4_pcu_mcb_off_voltage}}"
-              }
-            ],
-            [
-              {
-                "text": "PV Line-5 & PCU MCB Isolator Voltage in ON position (Volts):"
-              },
-              {
-                "text": "{{ongrid_pv_line_5_pcu_mcb_on_voltage}}"
-              }
-            ],
-            [
-              {
-                "text": "PV Line-5 & PCU MCB Isolator Voltage in OFF position (Volts):"
-              },
-              {
-                "text": "{{ongrid_pv_line_5_pcu_mcb_off_voltage}}"
-              }
-            ],
-            [
-              {
-                "text": "ACDB Contactor R-Y Voltage in ON position (Volts):"
-              },
-              {
-                "text": "{{ongrid_acdb_contactor_ry_on_voltage}}"
-              }
-            ],
-            [
-              {
-                "text": "ACDB Contactor R-Y Voltage in OFF position (Volts):"
-              },
-              {
-                "text": "{{ongrid_acdb_contactor_ry_off_voltage}}"
-              }
-            ],
-            [
-              {
-                "text": "ACDB Contactor Y-B Voltage in ON position (Volts):"
-              },
-              {
-                "text": "{{ongrid_acdb_contactor_yb_on_voltage}}"
-              }
-            ],
-            [
-              {
-                "text": "ACDB Contactor Y-B Voltage in OFF position (Volts):"
-              },
-              {
-                "text": "{{ongrid_acdb_contactor_yb_off_voltage}}"
-              }
-            ],
-            [
-              {
-                "text": "ACDB Contactor R-B Voltage in ON position (Volts):"
-              },
-              {
-                "text": "{{ongrid_acdb_contactor_rb_on_voltage}}"
-              }
-            ],
-            [
-              {
-                "text": "ACDB Contactor R-B Voltage in OFF position (Volts):"
-              },
-              {
-                "text": "{{ongrid_acdb_contactor_rb_off_voltage}}"
-              }
-            ],
-            [
-              {
-                "text": "ACDB MCB R-Y Voltage in ON position (Volts):"
-              },
-              {
-                "text": "{{ongrid_acdb_mcb_ry_on_voltage}}"
-              }
-            ],
-            [
-              {
-                "text": "ACDB MCB R-Y Voltage in OFF position (Volts):"
-              },
-              {
-                "text": "{{ongrid_acdb_mcb_ry_off_voltage}}"
-              }
-            ],
-            [
-              {
-                "text": "ACDB MCB Y-B Voltage in ON position (Volts):"
-              },
-              {
-                "text": "{{ongrid_acdb_mcb_yb_on_voltage}}"
-              }
-            ],
-            [
-              {
-                "text": "ACDB MCB Y-B Voltage in OFF position (Volts):"
-              },
-              {
-                "text": "{{ongrid_acdb_mcb_yb_off_voltage}}"
-              }
-            ],
-            [
-              {
-                "text": "ACDB MCB R-B Voltage in ON position (Volts):"
-              },
-              {
-                "text": "{{ongrid_acdb_mcb_rb_on_voltage}}"
-              }
-            ],
-            [
-              {
-                "text": "ACDB MCB R-B Voltage in OFF position (Volts):"
-              },
-              {
-                "text": "{{ongrid_acdb_mcb_rb_off_voltage}}"
-              }
-            ],
-            [
-              {
-                "text": "LT Panel Main MCB R-Y Voltage in ON position (Volts):"
-              },
-              {
-                "text": "{{ongrid_lt_panel_main_mcb_ry_on_voltage}}"
-              }
-            ],
-            [
-              {
-                "text": "LT Panel Main MCB R-Y Voltage in OFF position (Volts):"
-              },
-              {
-                "text": "{{ongrid_lt_panel_main_mcb_ry_off_voltage}}"
-              }
-            ],
-            [
-              {
-                "text": "LT Panel Main MCB Y-B Voltage in ON position (Volts):"
-              },
-              {
-                "text": "{{ongrid_lt_panel_main_mcb_yb_on_voltage}}"
-              }
-            ],
-            [
-              {
-                "text": "LT Panel Main MCB Y-B Voltage in OFF position (Volts):"
-              },
-              {
-                "text": "{{ongrid_lt_panel_main_mcb_yb_off_voltage}}"
-              }
-            ],
-            [
-              {
-                "text": "LT Panel Main MCB R-B Voltage in ON position (Volts):"
-              },
-              {
-                "text": "{{ongrid_lt_panel_main_mcb_rb_on_voltage}}"
-              }
-            ],
-            [
-              {
-                "text": "LT Panel Main MCB R-B Voltage in OFF position (Volts):"
-              },
-              {
-                "text": "{{ongrid_lt_panel_main_mcb_rb_off_voltage}}"
-              }
-            ],
-            [
-              {
-                "text": "LT Panel Phase MCB-1 R-Y Voltage in ON position (Volts):"
-              },
-              {
-                "text": "{{ongrid_lt_panel_phase_mcb_1_ry_on_voltage}}"
-              }
-            ],
-            [
-              {
-                "text": "LT Panel Phase MCB-1 R-Y Voltage in OFF position (Volts):"
-              },
-              {
-                "text": "{{ongrid_lt_panel_phase_mcb_1_ry_off_voltage}}"
-              }
-            ],
-            [
-              {
-                "text": "LT Panel Phase MCB-1 Y-B Voltage in ON position (Volts):"
-              },
-              {
-                "text": "{{ongrid_lt_panel_phase_mcb_1_yb_on_voltage}}"
-              }
-            ],
-            [
-              {
-                "text": "LT Panel Phase MCB-1 Y-B Voltage in OFF position (Volts):"
-              },
-              {
-                "text": "{{ongrid_lt_panel_phase_mcb_1_yb_off_voltage}}"
-              }
-            ],
-            [
-              {
-                "text": "LT Panel Phase MCB-1 R-B Voltage in ON position (Volts):"
-              },
-              {
-                "text": "{{ongrid_lt_panel_phase_mcb_1_rb_on_voltage}}"
-              }
-            ],
-            [
-              {
-                "text": "LT Panel Phase MCB-1 R-B Voltage in OFF position (Volts):"
-              },
-              {
-                "text": "{{ongrid_lt_panel_phase_mcb_1_rb_off_voltage}}"
-              }
-            ],
-            [
-              {
-                "text": "LT Panel Phase MCB-2 R-Y Voltage in ON position (Volts):"
-              },
-              {
-                "text": "{{ongrid_lt_panel_phase_mcb_2_ry_on_voltage}}"
-              }
-            ],
-            [
-              {
-                "text": "LT Panel Phase MCB-2 R-Y Voltage in OFF position (Volts):"
-              },
-              {
-                "text": "{{ongrid_lt_panel_phase_mcb_2_ry_off_voltage}}"
-              }
-            ],
-            [
-              {
-                "text": "LT Panel Phase MCB-2 Y-B Voltage in ON position (Volts):"
-              },
-              {
-                "text": "{{ongrid_lt_panel_phase_mcb_2_yb_on_voltage}}"
-              }
-            ],
-            [
-              {
-                "text": "LT Panel Phase MCB-2 Y-B Voltage in OFF position (Volts):"
-              },
-              {
-                "text": "{{ongrid_lt_panel_phase_mcb_2_yb_off_voltage}}"
-              }
-            ],
-            [
-              {
-                "text": "LT Panel Phase MCB-2 R-B Voltage in ON position (Volts):"
-              },
-              {
-                "text": "{{ongrid_lt_panel_phase_mcb_2_rb_on_voltage}}"
-              }
-            ],
-            [
-              {
-                "text": "LT Panel Phase MCB-2 R-B Voltage in OFF position (Volts):"
-              },
-              {
-                "text": "{{ongrid_lt_panel_phase_mcb_2_rb_off_voltage}}"
-              }
-            ],
-            [
-              {
-                "text": "LT Panel Phase MCB-3 R-Y Voltage in ON position (Volts):"
-              },
-              {
-                "text": "{{ongrid_lt_panel_phase_mcb_3_ry_on_voltage}}"
-              }
-            ],
-            [
-              {
-                "text": "LT Panel Phase MCB-3 R-Y Voltage in OFF position (Volts):"
-              },
-              {
-                "text": "{{ongrid_lt_panel_phase_mcb_3_ry_off_voltage}}"
-              }
-            ],
-            [
-              {
-                "text": "LT Panel Phase MCB-3 Y-B Voltage in ON position (Volts):"
-              },
-              {
-                "text": "{{ongrid_lt_panel_phase_mcb_3_yb_on_voltage}}"
-              }
-            ],
-            [
-              {
-                "text": "LT Panel Phase MCB-3 Y-B Voltage in OFF position (Volts):"
-              },
-              {
-                "text": "{{ongrid_lt_panel_phase_mcb_3_yb_off_voltage}}"
-              }
-            ],
-            [
-              {
-                "text": "LT Panel Phase MCB-3 R-B Voltage in ON position (Volts):"
-              },
-              {
-                "text": "{{ongrid_lt_panel_phase_mcb_3_rb_on_voltage}}"
-              }
-            ],
-            [
-              {
-                "text": "LT Panel Phase MCB-3 R-B Voltage in OFF position (Volts):"
-              },
-              {
-                "text": "{{ongrid_lt_panel_phase_mcb_3_rb_off_voltage}}"
-              }
+              { "text": "{{ongrid_lt_ht_panel_main_mcb_4_pole_off_voltage}}" }
             ]
           ]
         },
@@ -1537,11 +1151,27 @@
         "layout": ""
       },
       {
-        "text": "Asset Serial Number",
+        "text": "Annexure – Serial Numbers",
         "style": "header",
         "pageBreak": "before"
       },
-      { "text": "Panel", "style": "tableHeader" },
+      { "text": "Solar Panel", "style": "tableHeader" },
+      {
+        "table": {
+          "widths": ["auto", "*", "auto", "*", "auto", "*"],
+          "body": [
+            [
+              { "text": "Make:", "style": "tableHeader" },
+              { "text": "{{annexure_solar_panel_make}}" },
+              { "text": "Model:", "style": "tableHeader" },
+              { "text": "{{annexure_solar_panel_model}}" },
+              { "text": "Capacity per unit:", "style": "tableHeader" },
+              { "text": "{{annexure_solar_panel_capacity_per_unit}}" }
+            ]
+          ]
+        },
+        "layout": ""
+      },
       {
         "table": {
           "headerRows": 1,
@@ -1556,22 +1186,32 @@
         },
         "layout": ""
       },
-      { "text": "Battery", "style": "tableHeader" },
+      {
+        "text": "Solar PCU / Inverter (With external charge controller)",
+        "style": "tableHeader"
+      },
       {
         "table": {
-          "headerRows": 1,
-          "widths": [100, "*"],
+          "widths": ["auto", "*", "auto", "*", "auto", "*"],
           "body": [
             [
-              { "text": "Serial No.", "style": "tableHeader" },
-              { "text": "Asset Serial Number", "style": "tableHeader" }
-            ],
-            "{{#battery_serial_rows}}[\"{{srNo}}\",\"{{serialNumber}}\"]{{/battery_serial_rows}}"
+              { "text": "Make:", "style": "tableHeader" },
+              {
+                "text": "{{annexure_solar_pcu_inverter_with_external_charge_controller_make}}"
+              },
+              { "text": "Model:", "style": "tableHeader" },
+              {
+                "text": "{{annexure_solar_pcu_inverter_with_external_charge_controller_model}}"
+              },
+              { "text": "Capacity per unit:", "style": "tableHeader" },
+              {
+                "text": "{{annexure_solar_pcu_inverter_with_external_charge_controller_capacity_per_unit}}"
+              }
+            ]
           ]
         },
         "layout": ""
       },
-      { "text": "Inverter", "style": "tableHeader" },
       {
         "table": {
           "headerRows": 1,
@@ -1582,6 +1222,64 @@
               { "text": "Asset Serial Number", "style": "tableHeader" }
             ],
             "{{#inverter_serial_rows}}[\"{{srNo}}\",\"{{serialNumber}}\"]{{/inverter_serial_rows}}"
+          ]
+        },
+        "layout": ""
+      },
+      { "text": "Net Meter", "style": "tableHeader" },
+      {
+        "table": {
+          "widths": ["auto", "*", "auto", "*"],
+          "body": [
+            [
+              { "text": "Make:", "style": "tableHeader" },
+              { "text": "{{annexure_net_meter_make}}" },
+              { "text": "Model:", "style": "tableHeader" },
+              { "text": "{{annexure_net_meter_model}}" }
+            ]
+          ]
+        },
+        "layout": ""
+      },
+      {
+        "table": {
+          "headerRows": 1,
+          "widths": [100, "*"],
+          "body": [
+            [
+              { "text": "Serial No.", "style": "tableHeader" },
+              { "text": "Serial Number", "style": "tableHeader" }
+            ],
+            ["1", "{{annexure_net_meter_serial_number_1}}"]
+          ]
+        },
+        "layout": ""
+      },
+      { "text": "Solar Meter", "style": "tableHeader" },
+      {
+        "table": {
+          "widths": ["auto", "*", "auto", "*"],
+          "body": [
+            [
+              { "text": "Make:", "style": "tableHeader" },
+              { "text": "{{annexure_solar_meter_make}}" },
+              { "text": "Model:", "style": "tableHeader" },
+              { "text": "{{annexure_solar_meter_model}}" }
+            ]
+          ]
+        },
+        "layout": ""
+      },
+      {
+        "table": {
+          "headerRows": 1,
+          "widths": [100, "*"],
+          "body": [
+            [
+              { "text": "Serial No.", "style": "tableHeader" },
+              { "text": "Serial Number", "style": "tableHeader" }
+            ],
+            ["1", "{{annexure_solar_meter_serial_number_1}}"]
           ]
         },
         "layout": ""
@@ -2436,74 +2134,6 @@
               },
               {
                 "image": "{{INSTALLATION_IMAGE_25_3}}",
-                "width": 155,
-                "fit": [155, 180]
-              }
-            ],
-            "columnGap": 5
-          }
-        ],
-        "unbreakable": true
-      },
-      {
-        "stack": [
-          {
-            "text": "{{installation_image_26_title}}",
-            "style": "tableHeader",
-            "margin": [0, 10, 0, 2]
-          },
-          {
-            "text": "{{installation_image_26_na}}",
-            "margin": [0, 0, 0, 2]
-          },
-          {
-            "columns": [
-              {
-                "image": "{{INSTALLATION_IMAGE_26_1}}",
-                "width": 155,
-                "fit": [155, 180]
-              },
-              {
-                "image": "{{INSTALLATION_IMAGE_26_2}}",
-                "width": 155,
-                "fit": [155, 180]
-              },
-              {
-                "image": "{{INSTALLATION_IMAGE_26_3}}",
-                "width": 155,
-                "fit": [155, 180]
-              }
-            ],
-            "columnGap": 5
-          }
-        ],
-        "unbreakable": true
-      },
-      {
-        "stack": [
-          {
-            "text": "{{installation_image_27_title}}",
-            "style": "tableHeader",
-            "margin": [0, 10, 0, 2]
-          },
-          {
-            "text": "{{installation_image_27_na}}",
-            "margin": [0, 0, 0, 2]
-          },
-          {
-            "columns": [
-              {
-                "image": "{{INSTALLATION_IMAGE_27_1}}",
-                "width": 155,
-                "fit": [155, 180]
-              },
-              {
-                "image": "{{INSTALLATION_IMAGE_27_2}}",
-                "width": 155,
-                "fit": [155, 180]
-              },
-              {
-                "image": "{{INSTALLATION_IMAGE_27_3}}",
                 "width": 155,
                 "fit": [155, 180]
               }
