@@ -74,6 +74,12 @@
                 }
               },
               {
+                "variable": "invoiceNumber",
+                "value": {
+                  "path": "$.invoiceNumber"
+                }
+              },
+              {
                 "variable": "project_block",
                 "value": {
                   "path": "$.project_block"
@@ -95,24 +101,6 @@
                 "variable": "solar_module_qty",
                 "value": {
                   "path": "$.solar_module_qty"
-                }
-              },
-              {
-                "variable": "solar_battery_make",
-                "value": {
-                  "path": "$.solar_battery_make"
-                }
-              },
-              {
-                "variable": "solar_battery_capacity",
-                "value": {
-                  "path": "$.solar_battery_capacity"
-                }
-              },
-              {
-                "variable": "solar_battery_qty",
-                "value": {
-                  "path": "$.solar_battery_qty"
                 }
               },
               {
@@ -350,24 +338,6 @@
                 }
               },
               {
-                "variable": "lt_panel_net_meter_make",
-                "value": {
-                  "path": "$.lt_panel_net_meter_make"
-                }
-              },
-              {
-                "variable": "lt_panel_net_meter_capacity",
-                "value": {
-                  "path": "$.lt_panel_net_meter_capacity"
-                }
-              },
-              {
-                "variable": "lt_panel_net_meter_qty",
-                "value": {
-                  "path": "$.lt_panel_net_meter_qty"
-                }
-              },
-              {
                 "variable": "marking_ac_earthing_make",
                 "value": {
                   "path": "$.marking_ac_earthing_make"
@@ -491,24 +461,6 @@
                 "variable": "fire_extinguisher_qty",
                 "value": {
                   "path": "$.fire_extinguisher_qty"
-                }
-              },
-              {
-                "variable": "isolator_mcbs_pvc_case_make",
-                "value": {
-                  "path": "$.isolator_mcbs_pvc_case_make"
-                }
-              },
-              {
-                "variable": "isolator_mcbs_pvc_case_capacity",
-                "value": {
-                  "path": "$.isolator_mcbs_pvc_case_capacity"
-                }
-              },
-              {
-                "variable": "isolator_mcbs_pvc_case_qty",
-                "value": {
-                  "path": "$.isolator_mcbs_pvc_case_qty"
                 }
               },
               {
@@ -752,21 +704,9 @@
                 }
               },
               {
-                "variable": "ongrid_each_pcu_rating_kva",
-                "value": {
-                  "path": "$.ongrid_each_pcu_rating_kva"
-                }
-              },
-              {
                 "variable": "ongrid_each_pcu_rating_phase",
                 "value": {
                   "path": "$.ongrid_each_pcu_rating_phase"
-                }
-              },
-              {
-                "variable": "ongrid_total_pcu_capacity_kva",
-                "value": {
-                  "path": "$.ongrid_total_pcu_capacity_kva"
                 }
               },
               {
@@ -800,21 +740,9 @@
                 }
               },
               {
-                "variable": "ongrid_1ph_load_voltage_uom",
-                "value": {
-                  "path": "$.ongrid_1ph_load_voltage_uom"
-                }
-              },
-              {
                 "variable": "ongrid_1ph_output_frequency_mv",
                 "value": {
                   "path": "$.ongrid_1ph_output_frequency_mv"
-                }
-              },
-              {
-                "variable": "ongrid_1ph_output_frequency_uom",
-                "value": {
-                  "path": "$.ongrid_1ph_output_frequency_uom"
                 }
               },
               {
@@ -824,21 +752,9 @@
                 }
               },
               {
-                "variable": "ongrid_1ph_output_power_uom",
-                "value": {
-                  "path": "$.ongrid_1ph_output_power_uom"
-                }
-              },
-              {
                 "variable": "ongrid_3ph_r_phase_neutral_mv",
                 "value": {
                   "path": "$.ongrid_3ph_r_phase_neutral_mv"
-                }
-              },
-              {
-                "variable": "ongrid_3ph_r_phase_neutral_uom",
-                "value": {
-                  "path": "$.ongrid_3ph_r_phase_neutral_uom"
                 }
               },
               {
@@ -848,21 +764,9 @@
                 }
               },
               {
-                "variable": "ongrid_3ph_r_phase_neutral_freq_uom",
-                "value": {
-                  "path": "$.ongrid_3ph_r_phase_neutral_freq_uom"
-                }
-              },
-              {
                 "variable": "ongrid_3ph_r_phase_neutral_current_mv",
                 "value": {
                   "path": "$.ongrid_3ph_r_phase_neutral_current_mv"
-                }
-              },
-              {
-                "variable": "ongrid_3ph_r_phase_neutral_current_uom",
-                "value": {
-                  "path": "$.ongrid_3ph_r_phase_neutral_current_uom"
                 }
               },
               {
@@ -872,21 +776,9 @@
                 }
               },
               {
-                "variable": "ongrid_3ph_y_phase_neutral_uom",
-                "value": {
-                  "path": "$.ongrid_3ph_y_phase_neutral_uom"
-                }
-              },
-              {
                 "variable": "ongrid_3ph_y_phase_neutral_freq_mv",
                 "value": {
                   "path": "$.ongrid_3ph_y_phase_neutral_freq_mv"
-                }
-              },
-              {
-                "variable": "ongrid_3ph_y_phase_neutral_freq_uom",
-                "value": {
-                  "path": "$.ongrid_3ph_y_phase_neutral_freq_uom"
                 }
               },
               {
@@ -896,21 +788,9 @@
                 }
               },
               {
-                "variable": "ongrid_3ph_y_phase_neutral_current_uom",
-                "value": {
-                  "path": "$.ongrid_3ph_y_phase_neutral_current_uom"
-                }
-              },
-              {
                 "variable": "ongrid_3ph_b_phase_neutral_mv",
                 "value": {
                   "path": "$.ongrid_3ph_b_phase_neutral_mv"
-                }
-              },
-              {
-                "variable": "ongrid_3ph_b_phase_neutral_uom",
-                "value": {
-                  "path": "$.ongrid_3ph_b_phase_neutral_uom"
                 }
               },
               {
@@ -920,21 +800,9 @@
                 }
               },
               {
-                "variable": "ongrid_3ph_b_phase_neutral_freq_uom",
-                "value": {
-                  "path": "$.ongrid_3ph_b_phase_neutral_freq_uom"
-                }
-              },
-              {
                 "variable": "ongrid_3ph_b_phase_neutral_current_mv",
                 "value": {
                   "path": "$.ongrid_3ph_b_phase_neutral_current_mv"
-                }
-              },
-              {
-                "variable": "ongrid_3ph_b_phase_neutral_current_uom",
-                "value": {
-                  "path": "$.ongrid_3ph_b_phase_neutral_current_uom"
                 }
               },
               {
@@ -944,69 +812,15 @@
                 }
               },
               {
-                "variable": "ongrid_3ph_r_y_phase_voltage_uom",
-                "value": {
-                  "path": "$.ongrid_3ph_r_y_phase_voltage_uom"
-                }
-              },
-              {
-                "variable": "ongrid_3ph_r_y_phase_freq_mv",
-                "value": {
-                  "path": "$.ongrid_3ph_r_y_phase_freq_mv"
-                }
-              },
-              {
-                "variable": "ongrid_3ph_r_y_phase_freq_uom",
-                "value": {
-                  "path": "$.ongrid_3ph_r_y_phase_freq_uom"
-                }
-              },
-              {
                 "variable": "ongrid_3ph_r_b_phase_voltage_mv",
                 "value": {
                   "path": "$.ongrid_3ph_r_b_phase_voltage_mv"
                 }
               },
               {
-                "variable": "ongrid_3ph_r_b_phase_voltage_uom",
-                "value": {
-                  "path": "$.ongrid_3ph_r_b_phase_voltage_uom"
-                }
-              },
-              {
-                "variable": "ongrid_3ph_r_b_phase_freq_mv",
-                "value": {
-                  "path": "$.ongrid_3ph_r_b_phase_freq_mv"
-                }
-              },
-              {
-                "variable": "ongrid_3ph_r_b_phase_freq_uom",
-                "value": {
-                  "path": "$.ongrid_3ph_r_b_phase_freq_uom"
-                }
-              },
-              {
                 "variable": "ongrid_3ph_y_b_phase_voltage_mv",
                 "value": {
                   "path": "$.ongrid_3ph_y_b_phase_voltage_mv"
-                }
-              },
-              {
-                "variable": "ongrid_3ph_y_b_phase_voltage_uom",
-                "value": {
-                  "path": "$.ongrid_3ph_y_b_phase_voltage_uom"
-                }
-              },
-              {
-                "variable": "ongrid_3ph_y_b_phase_freq_mv",
-                "value": {
-                  "path": "$.ongrid_3ph_y_b_phase_freq_mv"
-                }
-              },
-              {
-                "variable": "ongrid_3ph_y_b_phase_freq_uom",
-                "value": {
-                  "path": "$.ongrid_3ph_y_b_phase_freq_uom"
                 }
               },
               {
@@ -1118,339 +932,9 @@
                 }
               },
               {
-                "variable": "ongrid_acdb1_pcu_rybn_status",
-                "value": {
-                  "path": "$.ongrid_acdb1_pcu_rybn_status"
-                }
-              },
-              {
-                "variable": "ongrid_acdb1_rybn_status",
-                "value": {
-                  "path": "$.ongrid_acdb1_rybn_status"
-                }
-              },
-              {
-                "variable": "ongrid_solar_check_meter_acdb1_rybn_status",
-                "value": {
-                  "path": "$.ongrid_solar_check_meter_acdb1_rybn_status"
-                }
-              },
-              {
-                "variable": "ongrid_solar_check_meter_rybn_status",
-                "value": {
-                  "path": "$.ongrid_solar_check_meter_rybn_status"
-                }
-              },
-              {
-                "variable": "ongrid_lt_panel_solar_check_meter_rybn_status",
-                "value": {
-                  "path": "$.ongrid_lt_panel_solar_check_meter_rybn_status"
-                }
-              },
-              {
-                "variable": "ongrid_lt_panel_bidirectional_meter_rybn_status",
-                "value": {
-                  "path": "$.ongrid_lt_panel_bidirectional_meter_rybn_status"
-                }
-              },
-              {
-                "variable": "ongrid_bidirectional_meter_acdb2_rybn_status",
-                "value": {
-                  "path": "$.ongrid_bidirectional_meter_acdb2_rybn_status"
-                }
-              },
-              {
-                "variable": "ongrid_bidirectional_meter_grid_rybn_status",
-                "value": {
-                  "path": "$.ongrid_bidirectional_meter_grid_rybn_status"
-                }
-              },
-              {
-                "variable": "ongrid_pv_line_1_pcu_mcb_on_voltage",
-                "value": {
-                  "path": "$.ongrid_pv_line_1_pcu_mcb_on_voltage"
-                }
-              },
-              {
-                "variable": "ongrid_pv_line_1_pcu_mcb_off_voltage",
-                "value": {
-                  "path": "$.ongrid_pv_line_1_pcu_mcb_off_voltage"
-                }
-              },
-              {
-                "variable": "ongrid_pv_line_2_pcu_mcb_on_voltage",
-                "value": {
-                  "path": "$.ongrid_pv_line_2_pcu_mcb_on_voltage"
-                }
-              },
-              {
-                "variable": "ongrid_pv_line_2_pcu_mcb_off_voltage",
-                "value": {
-                  "path": "$.ongrid_pv_line_2_pcu_mcb_off_voltage"
-                }
-              },
-              {
-                "variable": "ongrid_pv_line_3_pcu_mcb_on_voltage",
-                "value": {
-                  "path": "$.ongrid_pv_line_3_pcu_mcb_on_voltage"
-                }
-              },
-              {
-                "variable": "ongrid_pv_line_3_pcu_mcb_off_voltage",
-                "value": {
-                  "path": "$.ongrid_pv_line_3_pcu_mcb_off_voltage"
-                }
-              },
-              {
-                "variable": "ongrid_pv_line_4_pcu_mcb_on_voltage",
-                "value": {
-                  "path": "$.ongrid_pv_line_4_pcu_mcb_on_voltage"
-                }
-              },
-              {
-                "variable": "ongrid_pv_line_4_pcu_mcb_off_voltage",
-                "value": {
-                  "path": "$.ongrid_pv_line_4_pcu_mcb_off_voltage"
-                }
-              },
-              {
-                "variable": "ongrid_pv_line_5_pcu_mcb_on_voltage",
-                "value": {
-                  "path": "$.ongrid_pv_line_5_pcu_mcb_on_voltage"
-                }
-              },
-              {
-                "variable": "ongrid_pv_line_5_pcu_mcb_off_voltage",
-                "value": {
-                  "path": "$.ongrid_pv_line_5_pcu_mcb_off_voltage"
-                }
-              },
-              {
-                "variable": "ongrid_acdb_contactor_ry_on_voltage",
-                "value": {
-                  "path": "$.ongrid_acdb_contactor_ry_on_voltage"
-                }
-              },
-              {
-                "variable": "ongrid_acdb_contactor_ry_off_voltage",
-                "value": {
-                  "path": "$.ongrid_acdb_contactor_ry_off_voltage"
-                }
-              },
-              {
-                "variable": "ongrid_acdb_contactor_yb_on_voltage",
-                "value": {
-                  "path": "$.ongrid_acdb_contactor_yb_on_voltage"
-                }
-              },
-              {
-                "variable": "ongrid_acdb_contactor_yb_off_voltage",
-                "value": {
-                  "path": "$.ongrid_acdb_contactor_yb_off_voltage"
-                }
-              },
-              {
-                "variable": "ongrid_acdb_contactor_rb_on_voltage",
-                "value": {
-                  "path": "$.ongrid_acdb_contactor_rb_on_voltage"
-                }
-              },
-              {
-                "variable": "ongrid_acdb_contactor_rb_off_voltage",
-                "value": {
-                  "path": "$.ongrid_acdb_contactor_rb_off_voltage"
-                }
-              },
-              {
-                "variable": "ongrid_acdb_mcb_ry_on_voltage",
-                "value": {
-                  "path": "$.ongrid_acdb_mcb_ry_on_voltage"
-                }
-              },
-              {
-                "variable": "ongrid_acdb_mcb_ry_off_voltage",
-                "value": {
-                  "path": "$.ongrid_acdb_mcb_ry_off_voltage"
-                }
-              },
-              {
-                "variable": "ongrid_acdb_mcb_yb_on_voltage",
-                "value": {
-                  "path": "$.ongrid_acdb_mcb_yb_on_voltage"
-                }
-              },
-              {
-                "variable": "ongrid_acdb_mcb_yb_off_voltage",
-                "value": {
-                  "path": "$.ongrid_acdb_mcb_yb_off_voltage"
-                }
-              },
-              {
-                "variable": "ongrid_acdb_mcb_rb_on_voltage",
-                "value": {
-                  "path": "$.ongrid_acdb_mcb_rb_on_voltage"
-                }
-              },
-              {
-                "variable": "ongrid_acdb_mcb_rb_off_voltage",
-                "value": {
-                  "path": "$.ongrid_acdb_mcb_rb_off_voltage"
-                }
-              },
-              {
-                "variable": "ongrid_lt_panel_main_mcb_ry_on_voltage",
-                "value": {
-                  "path": "$.ongrid_lt_panel_main_mcb_ry_on_voltage"
-                }
-              },
-              {
-                "variable": "ongrid_lt_panel_main_mcb_ry_off_voltage",
-                "value": {
-                  "path": "$.ongrid_lt_panel_main_mcb_ry_off_voltage"
-                }
-              },
-              {
-                "variable": "ongrid_lt_panel_main_mcb_yb_on_voltage",
-                "value": {
-                  "path": "$.ongrid_lt_panel_main_mcb_yb_on_voltage"
-                }
-              },
-              {
-                "variable": "ongrid_lt_panel_main_mcb_yb_off_voltage",
-                "value": {
-                  "path": "$.ongrid_lt_panel_main_mcb_yb_off_voltage"
-                }
-              },
-              {
-                "variable": "ongrid_lt_panel_main_mcb_rb_on_voltage",
-                "value": {
-                  "path": "$.ongrid_lt_panel_main_mcb_rb_on_voltage"
-                }
-              },
-              {
-                "variable": "ongrid_lt_panel_main_mcb_rb_off_voltage",
-                "value": {
-                  "path": "$.ongrid_lt_panel_main_mcb_rb_off_voltage"
-                }
-              },
-              {
-                "variable": "ongrid_lt_panel_phase_mcb_1_ry_on_voltage",
-                "value": {
-                  "path": "$.ongrid_lt_panel_phase_mcb_1_ry_on_voltage"
-                }
-              },
-              {
-                "variable": "ongrid_lt_panel_phase_mcb_1_ry_off_voltage",
-                "value": {
-                  "path": "$.ongrid_lt_panel_phase_mcb_1_ry_off_voltage"
-                }
-              },
-              {
-                "variable": "ongrid_lt_panel_phase_mcb_1_yb_on_voltage",
-                "value": {
-                  "path": "$.ongrid_lt_panel_phase_mcb_1_yb_on_voltage"
-                }
-              },
-              {
-                "variable": "ongrid_lt_panel_phase_mcb_1_yb_off_voltage",
-                "value": {
-                  "path": "$.ongrid_lt_panel_phase_mcb_1_yb_off_voltage"
-                }
-              },
-              {
-                "variable": "ongrid_lt_panel_phase_mcb_1_rb_on_voltage",
-                "value": {
-                  "path": "$.ongrid_lt_panel_phase_mcb_1_rb_on_voltage"
-                }
-              },
-              {
-                "variable": "ongrid_lt_panel_phase_mcb_1_rb_off_voltage",
-                "value": {
-                  "path": "$.ongrid_lt_panel_phase_mcb_1_rb_off_voltage"
-                }
-              },
-              {
-                "variable": "ongrid_lt_panel_phase_mcb_2_ry_on_voltage",
-                "value": {
-                  "path": "$.ongrid_lt_panel_phase_mcb_2_ry_on_voltage"
-                }
-              },
-              {
-                "variable": "ongrid_lt_panel_phase_mcb_2_ry_off_voltage",
-                "value": {
-                  "path": "$.ongrid_lt_panel_phase_mcb_2_ry_off_voltage"
-                }
-              },
-              {
-                "variable": "ongrid_lt_panel_phase_mcb_2_yb_on_voltage",
-                "value": {
-                  "path": "$.ongrid_lt_panel_phase_mcb_2_yb_on_voltage"
-                }
-              },
-              {
-                "variable": "ongrid_lt_panel_phase_mcb_2_yb_off_voltage",
-                "value": {
-                  "path": "$.ongrid_lt_panel_phase_mcb_2_yb_off_voltage"
-                }
-              },
-              {
-                "variable": "ongrid_lt_panel_phase_mcb_2_rb_on_voltage",
-                "value": {
-                  "path": "$.ongrid_lt_panel_phase_mcb_2_rb_on_voltage"
-                }
-              },
-              {
-                "variable": "ongrid_lt_panel_phase_mcb_2_rb_off_voltage",
-                "value": {
-                  "path": "$.ongrid_lt_panel_phase_mcb_2_rb_off_voltage"
-                }
-              },
-              {
-                "variable": "ongrid_lt_panel_phase_mcb_3_ry_on_voltage",
-                "value": {
-                  "path": "$.ongrid_lt_panel_phase_mcb_3_ry_on_voltage"
-                }
-              },
-              {
-                "variable": "ongrid_lt_panel_phase_mcb_3_ry_off_voltage",
-                "value": {
-                  "path": "$.ongrid_lt_panel_phase_mcb_3_ry_off_voltage"
-                }
-              },
-              {
-                "variable": "ongrid_lt_panel_phase_mcb_3_yb_on_voltage",
-                "value": {
-                  "path": "$.ongrid_lt_panel_phase_mcb_3_yb_on_voltage"
-                }
-              },
-              {
-                "variable": "ongrid_lt_panel_phase_mcb_3_yb_off_voltage",
-                "value": {
-                  "path": "$.ongrid_lt_panel_phase_mcb_3_yb_off_voltage"
-                }
-              },
-              {
-                "variable": "ongrid_lt_panel_phase_mcb_3_rb_on_voltage",
-                "value": {
-                  "path": "$.ongrid_lt_panel_phase_mcb_3_rb_on_voltage"
-                }
-              },
-              {
-                "variable": "ongrid_lt_panel_phase_mcb_3_rb_off_voltage",
-                "value": {
-                  "path": "$.ongrid_lt_panel_phase_mcb_3_rb_off_voltage"
-                }
-              },
-              {
                 "variable": "ongrid_earth_pit_dc_earthing_mv",
                 "value": {
                   "path": "$.ongrid_earth_pit_dc_earthing_mv"
-                }
-              },
-              {
-                "variable": "ongrid_earth_pit_dc_earthing_uom",
-                "value": {
-                  "path": "$.ongrid_earth_pit_dc_earthing_uom"
                 }
               },
               {
@@ -1460,33 +944,15 @@
                 }
               },
               {
-                "variable": "ongrid_earth_pit_ac_earthing_uom",
-                "value": {
-                  "path": "$.ongrid_earth_pit_ac_earthing_uom"
-                }
-              },
-              {
                 "variable": "ongrid_earth_pit_lightning_arrester_1_mv",
                 "value": {
                   "path": "$.ongrid_earth_pit_lightning_arrester_1_mv"
                 }
               },
               {
-                "variable": "ongrid_earth_pit_lightning_arrester_1_uom",
-                "value": {
-                  "path": "$.ongrid_earth_pit_lightning_arrester_1_uom"
-                }
-              },
-              {
                 "variable": "ongrid_earth_pit_lightning_arrester_2_mv",
                 "value": {
                   "path": "$.ongrid_earth_pit_lightning_arrester_2_mv"
-                }
-              },
-              {
-                "variable": "ongrid_earth_pit_lightning_arrester_2_uom",
-                "value": {
-                  "path": "$.ongrid_earth_pit_lightning_arrester_2_uom"
                 }
               },
               {
@@ -1529,24 +995,6 @@
                 "variable": "ongrid_continuity_acdb_busbar_mv",
                 "value": {
                   "path": "$.ongrid_continuity_acdb_busbar_mv"
-                }
-              },
-              {
-                "variable": "ongrid_continuity_lt_panel_busbar_mv",
-                "value": {
-                  "path": "$.ongrid_continuity_lt_panel_busbar_mv"
-                }
-              },
-              {
-                "variable": "ongrid_continuity_loads_busbar_mv",
-                "value": {
-                  "path": "$.ongrid_continuity_loads_busbar_mv"
-                }
-              },
-              {
-                "variable": "ongrid_continuity_co_switch_busbar_mv",
-                "value": {
-                  "path": "$.ongrid_continuity_co_switch_busbar_mv"
                 }
               },
               {
@@ -1726,26 +1174,6 @@
                 }
               },
               {
-                "variable": "battery_serial_rows",
-                "value": {
-                  "path": "$.battery_serial_number.*"
-                },
-                "type": "array",
-                "format": {
-                  "type": "string",
-                  "scema": [
-                    {
-                      "value": "srNo",
-                      "variable": "srNo"
-                    },
-                    {
-                      "value": "serialNumber",
-                      "variable": "serialNumber"
-                    }
-                  ]
-                }
-              },
-              {
                 "variable": "inverter_serial_rows",
                 "value": {
                   "path": "$.inverter_serial_number.*"
@@ -1781,18 +1209,6 @@
                 "variable": "fire_extinguisher_uom_nos",
                 "value": {
                   "path": "$.fire_extinguisher_uom_nos"
-                }
-              },
-              {
-                "variable": "isolator_mcbs_pvc_case_uom_nos",
-                "value": {
-                  "path": "$.isolator_mcbs_pvc_case_uom_nos"
-                }
-              },
-              {
-                "variable": "lt_panel_net_meter_uom_nos",
-                "value": {
-                  "path": "$.lt_panel_net_meter_uom_nos"
                 }
               },
               {
@@ -1832,12 +1248,6 @@
                 }
               },
               {
-                "variable": "solar_battery_uom_nos",
-                "value": {
-                  "path": "$.solar_battery_uom_nos"
-                }
-              },
-              {
                 "variable": "solar_module_uom_nos",
                 "value": {
                   "path": "$.solar_module_uom_nos"
@@ -1848,6 +1258,276 @@
                 "value": {
                   "path": "$.solar_on_grid_pcu_inverter_uom_nos"
                 }
+              },
+              {
+                "variable": "gi_strip_lightning_arrestor_make",
+                "value": {
+                  "path": "$.gi_strip_lightning_arrestor_make"
+                }
+              },
+              {
+                "variable": "gi_strip_lightning_arrestor_capacity",
+                "value": {
+                  "path": "$.gi_strip_lightning_arrestor_capacity"
+                }
+              },
+              {
+                "variable": "gi_strip_lightning_arrestor_qty",
+                "value": {
+                  "path": "$.gi_strip_lightning_arrestor_qty"
+                }
+              },
+              {
+                "variable": "lt_ht_panel_make",
+                "value": {
+                  "path": "$.lt_ht_panel_make"
+                }
+              },
+              {
+                "variable": "lt_ht_panel_capacity",
+                "value": {
+                  "path": "$.lt_ht_panel_capacity"
+                }
+              },
+              {
+                "variable": "lt_ht_panel_uom_nos",
+                "value": {
+                  "path": "$.lt_ht_panel_uom_nos"
+                }
+              },
+              {
+                "variable": "lt_ht_panel_qty",
+                "value": {
+                  "path": "$.lt_ht_panel_qty"
+                }
+              },
+              {
+                "variable": "net_meter_make",
+                "value": {
+                  "path": "$.net_meter_make"
+                }
+              },
+              {
+                "variable": "net_meter_capacity",
+                "value": {
+                  "path": "$.net_meter_capacity"
+                }
+              },
+              {
+                "variable": "net_meter_uom_nos",
+                "value": {
+                  "path": "$.net_meter_uom_nos"
+                }
+              },
+              {
+                "variable": "net_meter_qty",
+                "value": {
+                  "path": "$.net_meter_qty"
+                }
+              },
+              {
+                "variable": "ongrid_each_pcu_rating_kw",
+                "value": {
+                  "path": "$.ongrid_each_pcu_rating_kw"
+                }
+              },
+              {
+                "variable": "ongrid_total_pcu_capacity_kw",
+                "value": {
+                  "path": "$.ongrid_total_pcu_capacity_kw"
+                }
+              },
+              {
+                "variable": "ongrid_gipb_pcu_output_rybn_status",
+                "value": {
+                  "path": "$.ongrid_gipb_pcu_output_rybn_status"
+                }
+              },
+              {
+                "variable": "ongrid_gipb_solar_meter_rybn_status",
+                "value": {
+                  "path": "$.ongrid_gipb_solar_meter_rybn_status"
+                }
+              },
+              {
+                "variable": "ongrid_solar_meter_gipb_rybn_status",
+                "value": {
+                  "path": "$.ongrid_solar_meter_gipb_rybn_status"
+                }
+              },
+              {
+                "variable": "ongrid_solar_meter_net_meter_rybn_status",
+                "value": {
+                  "path": "$.ongrid_solar_meter_net_meter_rybn_status"
+                }
+              },
+              {
+                "variable": "ongrid_net_meter_solar_meter_rybn_status",
+                "value": {
+                  "path": "$.ongrid_net_meter_solar_meter_rybn_status"
+                }
+              },
+              {
+                "variable": "ongrid_net_meter_lt_ht_panel_rybn_status",
+                "value": {
+                  "path": "$.ongrid_net_meter_lt_ht_panel_rybn_status"
+                }
+              },
+              {
+                "variable": "ongrid_lt_ht_panel_net_meter_rybn_status",
+                "value": {
+                  "path": "$.ongrid_lt_ht_panel_net_meter_rybn_status"
+                }
+              },
+              {
+                "variable": "ongrid_lt_ht_panel_main_grid_rybn_status",
+                "value": {
+                  "path": "$.ongrid_lt_ht_panel_main_grid_rybn_status"
+                }
+              },
+              {
+                "variable": "ongrid_gipb_contactor_2_pole_on_voltage",
+                "value": {
+                  "path": "$.ongrid_gipb_contactor_2_pole_on_voltage"
+                }
+              },
+              {
+                "variable": "ongrid_gipb_contactor_2_pole_off_voltage",
+                "value": {
+                  "path": "$.ongrid_gipb_contactor_2_pole_off_voltage"
+                }
+              },
+              {
+                "variable": "ongrid_gipb_contactor_4_pole_on_voltage",
+                "value": {
+                  "path": "$.ongrid_gipb_contactor_4_pole_on_voltage"
+                }
+              },
+              {
+                "variable": "ongrid_gipb_contactor_4_pole_off_voltage",
+                "value": {
+                  "path": "$.ongrid_gipb_contactor_4_pole_off_voltage"
+                }
+              },
+              {
+                "variable": "ongrid_gipb_mcb_2_pole_on_voltage",
+                "value": {
+                  "path": "$.ongrid_gipb_mcb_2_pole_on_voltage"
+                }
+              },
+              {
+                "variable": "ongrid_gipb_mcb_2_pole_off_voltage",
+                "value": {
+                  "path": "$.ongrid_gipb_mcb_2_pole_off_voltage"
+                }
+              },
+              {
+                "variable": "ongrid_gipb_mcb_4_pole_on_voltage",
+                "value": {
+                  "path": "$.ongrid_gipb_mcb_4_pole_on_voltage"
+                }
+              },
+              {
+                "variable": "ongrid_gipb_mcb_4_pole_off_voltage",
+                "value": {
+                  "path": "$.ongrid_gipb_mcb_4_pole_off_voltage"
+                }
+              },
+              {
+                "variable": "ongrid_lt_ht_panel_main_mcb_2_pole_on_voltage",
+                "value": {
+                  "path": "$.ongrid_lt_ht_panel_main_mcb_2_pole_on_voltage"
+                }
+              },
+              {
+                "variable": "ongrid_lt_ht_panel_main_mcb_2_pole_off_voltage",
+                "value": {
+                  "path": "$.ongrid_lt_ht_panel_main_mcb_2_pole_off_voltage"
+                }
+              },
+              {
+                "variable": "ongrid_lt_ht_panel_main_mcb_4_pole_on_voltage",
+                "value": {
+                  "path": "$.ongrid_lt_ht_panel_main_mcb_4_pole_on_voltage"
+                }
+              },
+              {
+                "variable": "ongrid_lt_ht_panel_main_mcb_4_pole_off_voltage",
+                "value": {
+                  "path": "$.ongrid_lt_ht_panel_main_mcb_4_pole_off_voltage"
+                }
+              },
+              {
+                "variable": "annexure_solar_panel_make",
+                "value": {
+                  "path": "$.annexure_solar_panel_make"
+                }
+              },
+              {
+                "variable": "annexure_solar_panel_model",
+                "value": {
+                  "path": "$.annexure_solar_panel_model"
+                }
+              },
+              {
+                "variable": "annexure_solar_panel_capacity_per_unit",
+                "value": {
+                  "path": "$.annexure_solar_panel_capacity_per_unit"
+                }
+              },
+              {
+                "variable": "annexure_solar_pcu_inverter_with_external_charge_controller_make",
+                "value": {
+                  "path": "$.annexure_solar_pcu_inverter_with_external_charge_controller_make"
+                }
+              },
+              {
+                "variable": "annexure_solar_pcu_inverter_with_external_charge_controller_model",
+                "value": {
+                  "path": "$.annexure_solar_pcu_inverter_with_external_charge_controller_model"
+                }
+              },
+              {
+                "variable": "annexure_solar_pcu_inverter_with_external_charge_controller_capacity_per_unit",
+                "value": {
+                  "path": "$.annexure_solar_pcu_inverter_with_external_charge_controller_capacity_per_unit"
+                }
+              },
+              {
+                "variable": "annexure_net_meter_make",
+                "value": {
+                  "path": "$.annexure_net_meter_make"
+                }
+              },
+              {
+                "variable": "annexure_net_meter_model",
+                "value": {
+                  "path": "$.annexure_net_meter_model"
+                }
+              },
+              {
+                "variable": "annexure_net_meter_serial_number_1",
+                "value": {
+                  "path": "$.annexure_net_meter_serial_number_1"
+                }
+              },
+              {
+                "variable": "annexure_solar_meter_make",
+                "value": {
+                  "path": "$.annexure_solar_meter_make"
+                }
+              },
+              {
+                "variable": "annexure_solar_meter_model",
+                "value": {
+                  "path": "$.annexure_solar_meter_model"
+                }
+              },
+              {
+                "variable": "annexure_solar_meter_serial_number_1",
+                "value": {
+                  "path": "$.annexure_solar_meter_serial_number_1"
+                }
               }
             ]
           },
@@ -1860,9 +1540,21 @@
                 }
               },
               {
+                "variable": "installation_image_1_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-1')].naText"
+                }
+              },
+              {
                 "variable": "installation_image_2_title",
                 "value": {
                   "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-2')].documentName"
+                }
+              },
+              {
+                "variable": "installation_image_2_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-2')].naText"
                 }
               },
               {
@@ -1872,9 +1564,21 @@
                 }
               },
               {
+                "variable": "installation_image_3_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-3')].naText"
+                }
+              },
+              {
                 "variable": "installation_image_4_title",
                 "value": {
                   "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-4')].documentName"
+                }
+              },
+              {
+                "variable": "installation_image_4_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-4')].naText"
                 }
               },
               {
@@ -1884,9 +1588,21 @@
                 }
               },
               {
+                "variable": "installation_image_5_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-5')].naText"
+                }
+              },
+              {
                 "variable": "installation_image_6_title",
                 "value": {
                   "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-6')].documentName"
+                }
+              },
+              {
+                "variable": "installation_image_6_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-6')].naText"
                 }
               },
               {
@@ -1896,9 +1612,21 @@
                 }
               },
               {
+                "variable": "installation_image_7_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-7')].naText"
+                }
+              },
+              {
                 "variable": "installation_image_8_title",
                 "value": {
                   "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-8')].documentName"
+                }
+              },
+              {
+                "variable": "installation_image_8_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-8')].naText"
                 }
               },
               {
@@ -1908,9 +1636,21 @@
                 }
               },
               {
+                "variable": "installation_image_9_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-9')].naText"
+                }
+              },
+              {
                 "variable": "installation_image_10_title",
                 "value": {
                   "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-10')].documentName"
+                }
+              },
+              {
+                "variable": "installation_image_10_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-10')].naText"
                 }
               },
               {
@@ -1920,9 +1660,21 @@
                 }
               },
               {
+                "variable": "installation_image_11_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-11')].naText"
+                }
+              },
+              {
                 "variable": "installation_image_12_title",
                 "value": {
                   "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-12')].documentName"
+                }
+              },
+              {
+                "variable": "installation_image_12_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-12')].naText"
                 }
               },
               {
@@ -1932,9 +1684,21 @@
                 }
               },
               {
+                "variable": "installation_image_13_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-13')].naText"
+                }
+              },
+              {
                 "variable": "installation_image_14_title",
                 "value": {
                   "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-14')].documentName"
+                }
+              },
+              {
+                "variable": "installation_image_14_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-14')].naText"
                 }
               },
               {
@@ -1944,9 +1708,21 @@
                 }
               },
               {
+                "variable": "installation_image_15_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-15')].naText"
+                }
+              },
+              {
                 "variable": "installation_image_16_title",
                 "value": {
                   "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-16')].documentName"
+                }
+              },
+              {
+                "variable": "installation_image_16_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-16')].naText"
                 }
               },
               {
@@ -1956,9 +1732,21 @@
                 }
               },
               {
+                "variable": "installation_image_17_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-17')].naText"
+                }
+              },
+              {
                 "variable": "installation_image_18_title",
                 "value": {
                   "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-18')].documentName"
+                }
+              },
+              {
+                "variable": "installation_image_18_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-18')].naText"
                 }
               },
               {
@@ -1968,9 +1756,21 @@
                 }
               },
               {
+                "variable": "installation_image_19_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-19')].naText"
+                }
+              },
+              {
                 "variable": "installation_image_20_title",
                 "value": {
                   "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-20')].documentName"
+                }
+              },
+              {
+                "variable": "installation_image_20_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-20')].naText"
                 }
               },
               {
@@ -1980,9 +1780,21 @@
                 }
               },
               {
+                "variable": "installation_image_21_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-21')].naText"
+                }
+              },
+              {
                 "variable": "installation_image_22_title",
                 "value": {
                   "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-22')].documentName"
+                }
+              },
+              {
+                "variable": "installation_image_22_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-22')].naText"
                 }
               },
               {
@@ -1992,9 +1804,21 @@
                 }
               },
               {
+                "variable": "installation_image_23_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-23')].naText"
+                }
+              },
+              {
                 "variable": "installation_image_24_title",
                 "value": {
                   "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-24')].documentName"
+                }
+              },
+              {
+                "variable": "installation_image_24_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-24')].naText"
                 }
               },
               {
@@ -2004,15 +1828,9 @@
                 }
               },
               {
-                "variable": "installation_image_26_title",
+                "variable": "installation_image_25_na",
                 "value": {
-                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-26')].documentName"
-                }
-              },
-              {
-                "variable": "installation_image_27_title",
-                "value": {
-                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-27')].documentName"
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-25')].naText"
                 }
               }
             ]
@@ -2993,84 +2811,6 @@
                     "type": "image"
                   }
                 ]
-              },
-              {
-                "path": "http://egov-filestore.core-dev:8080/filestore/v1/files/actualurl",
-                "queryParam": "tenantId=$.tenantId,fileStoreId=$.documents[?(@.documentType=='INSTALLATION_IMAGE-26')].fileStoreIds[0]",
-                "apiRequest": null,
-                "requesttype": "GET",
-                "responseMapping": [
-                  {
-                    "variable": "INSTALLATION_IMAGE_26_1",
-                    "value": "$.fileStoreIds[0].url",
-                    "type": "image"
-                  }
-                ]
-              },
-              {
-                "path": "http://egov-filestore.core-dev:8080/filestore/v1/files/actualurl",
-                "queryParam": "tenantId=$.tenantId,fileStoreId=$.documents[?(@.documentType=='INSTALLATION_IMAGE-26')].fileStoreIds[1]",
-                "apiRequest": null,
-                "requesttype": "GET",
-                "responseMapping": [
-                  {
-                    "variable": "INSTALLATION_IMAGE_26_2",
-                    "value": "$.fileStoreIds[0].url",
-                    "type": "image"
-                  }
-                ]
-              },
-              {
-                "path": "http://egov-filestore.core-dev:8080/filestore/v1/files/actualurl",
-                "queryParam": "tenantId=$.tenantId,fileStoreId=$.documents[?(@.documentType=='INSTALLATION_IMAGE-26')].fileStoreIds[2]",
-                "apiRequest": null,
-                "requesttype": "GET",
-                "responseMapping": [
-                  {
-                    "variable": "INSTALLATION_IMAGE_26_3",
-                    "value": "$.fileStoreIds[0].url",
-                    "type": "image"
-                  }
-                ]
-              },
-              {
-                "path": "http://egov-filestore.core-dev:8080/filestore/v1/files/actualurl",
-                "queryParam": "tenantId=$.tenantId,fileStoreId=$.documents[?(@.documentType=='INSTALLATION_IMAGE-27')].fileStoreIds[0]",
-                "apiRequest": null,
-                "requesttype": "GET",
-                "responseMapping": [
-                  {
-                    "variable": "INSTALLATION_IMAGE_27_1",
-                    "value": "$.fileStoreIds[0].url",
-                    "type": "image"
-                  }
-                ]
-              },
-              {
-                "path": "http://egov-filestore.core-dev:8080/filestore/v1/files/actualurl",
-                "queryParam": "tenantId=$.tenantId,fileStoreId=$.documents[?(@.documentType=='INSTALLATION_IMAGE-27')].fileStoreIds[1]",
-                "apiRequest": null,
-                "requesttype": "GET",
-                "responseMapping": [
-                  {
-                    "variable": "INSTALLATION_IMAGE_27_2",
-                    "value": "$.fileStoreIds[0].url",
-                    "type": "image"
-                  }
-                ]
-              },
-              {
-                "path": "http://egov-filestore.core-dev:8080/filestore/v1/files/actualurl",
-                "queryParam": "tenantId=$.tenantId,fileStoreId=$.documents[?(@.documentType=='INSTALLATION_IMAGE-27')].fileStoreIds[2]",
-                "apiRequest": null,
-                "requesttype": "GET",
-                "responseMapping": [
-                  {
-                    "variable": "INSTALLATION_IMAGE_27_3",
-                    "value": "$.fileStoreIds[0].url",
-                    "type": "image"
-                  }
-                ]
               }
             ]
           },
@@ -3083,9 +2823,21 @@
                 }
               },
               {
+                "variable": "installation_image_1_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-1')].naText"
+                }
+              },
+              {
                 "variable": "installation_image_2_title",
                 "value": {
                   "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-2')].documentName"
+                }
+              },
+              {
+                "variable": "installation_image_2_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-2')].naText"
                 }
               },
               {
@@ -3095,9 +2847,21 @@
                 }
               },
               {
+                "variable": "installation_image_3_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-3')].naText"
+                }
+              },
+              {
                 "variable": "installation_image_4_title",
                 "value": {
                   "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-4')].documentName"
+                }
+              },
+              {
+                "variable": "installation_image_4_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-4')].naText"
                 }
               },
               {
@@ -3107,9 +2871,21 @@
                 }
               },
               {
+                "variable": "installation_image_5_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-5')].naText"
+                }
+              },
+              {
                 "variable": "installation_image_6_title",
                 "value": {
                   "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-6')].documentName"
+                }
+              },
+              {
+                "variable": "installation_image_6_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-6')].naText"
                 }
               },
               {
@@ -3119,9 +2895,21 @@
                 }
               },
               {
+                "variable": "installation_image_7_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-7')].naText"
+                }
+              },
+              {
                 "variable": "installation_image_8_title",
                 "value": {
                   "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-8')].documentName"
+                }
+              },
+              {
+                "variable": "installation_image_8_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-8')].naText"
                 }
               },
               {
@@ -3131,9 +2919,21 @@
                 }
               },
               {
+                "variable": "installation_image_9_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-9')].naText"
+                }
+              },
+              {
                 "variable": "installation_image_10_title",
                 "value": {
                   "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-10')].documentName"
+                }
+              },
+              {
+                "variable": "installation_image_10_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-10')].naText"
                 }
               },
               {
@@ -3143,9 +2943,21 @@
                 }
               },
               {
+                "variable": "installation_image_11_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-11')].naText"
+                }
+              },
+              {
                 "variable": "installation_image_12_title",
                 "value": {
                   "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-12')].documentName"
+                }
+              },
+              {
+                "variable": "installation_image_12_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-12')].naText"
                 }
               },
               {
@@ -3155,9 +2967,21 @@
                 }
               },
               {
+                "variable": "installation_image_13_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-13')].naText"
+                }
+              },
+              {
                 "variable": "installation_image_14_title",
                 "value": {
                   "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-14')].documentName"
+                }
+              },
+              {
+                "variable": "installation_image_14_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-14')].naText"
                 }
               },
               {
@@ -3167,9 +2991,21 @@
                 }
               },
               {
+                "variable": "installation_image_15_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-15')].naText"
+                }
+              },
+              {
                 "variable": "installation_image_16_title",
                 "value": {
                   "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-16')].documentName"
+                }
+              },
+              {
+                "variable": "installation_image_16_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-16')].naText"
                 }
               },
               {
@@ -3179,9 +3015,21 @@
                 }
               },
               {
+                "variable": "installation_image_17_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-17')].naText"
+                }
+              },
+              {
                 "variable": "installation_image_18_title",
                 "value": {
                   "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-18')].documentName"
+                }
+              },
+              {
+                "variable": "installation_image_18_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-18')].naText"
                 }
               },
               {
@@ -3191,9 +3039,21 @@
                 }
               },
               {
+                "variable": "installation_image_19_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-19')].naText"
+                }
+              },
+              {
                 "variable": "installation_image_20_title",
                 "value": {
                   "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-20')].documentName"
+                }
+              },
+              {
+                "variable": "installation_image_20_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-20')].naText"
                 }
               },
               {
@@ -3203,9 +3063,21 @@
                 }
               },
               {
+                "variable": "installation_image_21_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-21')].naText"
+                }
+              },
+              {
                 "variable": "installation_image_22_title",
                 "value": {
                   "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-22')].documentName"
+                }
+              },
+              {
+                "variable": "installation_image_22_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-22')].naText"
                 }
               },
               {
@@ -3215,9 +3087,21 @@
                 }
               },
               {
+                "variable": "installation_image_23_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-23')].naText"
+                }
+              },
+              {
                 "variable": "installation_image_24_title",
                 "value": {
                   "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-24')].documentName"
+                }
+              },
+              {
+                "variable": "installation_image_24_na",
+                "value": {
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-24')].naText"
                 }
               },
               {
@@ -3227,15 +3111,9 @@
                 }
               },
               {
-                "variable": "installation_image_26_title",
+                "variable": "installation_image_25_na",
                 "value": {
-                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-26')].documentName"
-                }
-              },
-              {
-                "variable": "installation_image_27_title",
-                "value": {
-                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-27')].documentName"
+                  "path": "$.documents[?(@.documentType=='INSTALLATION_IMAGE-25')].naText"
                 }
               }
             ]
@@ -4212,84 +4090,6 @@
                 "responseMapping": [
                   {
                     "variable": "INSTALLATION_IMAGE_25_3",
-                    "value": "$.fileStoreIds[0].url",
-                    "type": "image"
-                  }
-                ]
-              },
-              {
-                "path": "http://egov-filestore.core-dev:8080/filestore/v1/files/actualurl",
-                "queryParam": "tenantId=$.tenantId,fileStoreId=$.documents[?(@.documentType=='INSTALLATION_IMAGE-26')].fileStoreIds[0]",
-                "apiRequest": null,
-                "requesttype": "GET",
-                "responseMapping": [
-                  {
-                    "variable": "INSTALLATION_IMAGE_26_1",
-                    "value": "$.fileStoreIds[0].url",
-                    "type": "image"
-                  }
-                ]
-              },
-              {
-                "path": "http://egov-filestore.core-dev:8080/filestore/v1/files/actualurl",
-                "queryParam": "tenantId=$.tenantId,fileStoreId=$.documents[?(@.documentType=='INSTALLATION_IMAGE-26')].fileStoreIds[1]",
-                "apiRequest": null,
-                "requesttype": "GET",
-                "responseMapping": [
-                  {
-                    "variable": "INSTALLATION_IMAGE_26_2",
-                    "value": "$.fileStoreIds[0].url",
-                    "type": "image"
-                  }
-                ]
-              },
-              {
-                "path": "http://egov-filestore.core-dev:8080/filestore/v1/files/actualurl",
-                "queryParam": "tenantId=$.tenantId,fileStoreId=$.documents[?(@.documentType=='INSTALLATION_IMAGE-26')].fileStoreIds[2]",
-                "apiRequest": null,
-                "requesttype": "GET",
-                "responseMapping": [
-                  {
-                    "variable": "INSTALLATION_IMAGE_26_3",
-                    "value": "$.fileStoreIds[0].url",
-                    "type": "image"
-                  }
-                ]
-              },
-              {
-                "path": "http://egov-filestore.core-dev:8080/filestore/v1/files/actualurl",
-                "queryParam": "tenantId=$.tenantId,fileStoreId=$.documents[?(@.documentType=='INSTALLATION_IMAGE-27')].fileStoreIds[0]",
-                "apiRequest": null,
-                "requesttype": "GET",
-                "responseMapping": [
-                  {
-                    "variable": "INSTALLATION_IMAGE_27_1",
-                    "value": "$.fileStoreIds[0].url",
-                    "type": "image"
-                  }
-                ]
-              },
-              {
-                "path": "http://egov-filestore.core-dev:8080/filestore/v1/files/actualurl",
-                "queryParam": "tenantId=$.tenantId,fileStoreId=$.documents[?(@.documentType=='INSTALLATION_IMAGE-27')].fileStoreIds[1]",
-                "apiRequest": null,
-                "requesttype": "GET",
-                "responseMapping": [
-                  {
-                    "variable": "INSTALLATION_IMAGE_27_2",
-                    "value": "$.fileStoreIds[0].url",
-                    "type": "image"
-                  }
-                ]
-              },
-              {
-                "path": "http://egov-filestore.core-dev:8080/filestore/v1/files/actualurl",
-                "queryParam": "tenantId=$.tenantId,fileStoreId=$.documents[?(@.documentType=='INSTALLATION_IMAGE-27')].fileStoreIds[2]",
-                "apiRequest": null,
-                "requesttype": "GET",
-                "responseMapping": [
-                  {
-                    "variable": "INSTALLATION_IMAGE_27_3",
                     "value": "$.fileStoreIds[0].url",
                     "type": "image"
                   }
